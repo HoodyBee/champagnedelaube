@@ -19,7 +19,7 @@ export function Photo({
   className = "",
 }: {
   image?: Img | null;
-  ratio?: "4/5" | "4/3" | "3/2" | "16/9" | "1/1";
+  ratio?: "4/5" | "4/3" | "3/2" | "16/9" | "21/9" | "1/1";
   sizes: string;
   priority?: boolean;
   /** Conservé pour compatibilité : le visuel provisoire n'affiche plus de texte. */

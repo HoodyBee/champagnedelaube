@@ -99,7 +99,8 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
         </div>
 
         <section aria-label={t("formTitle")} className="surface-chaude rounded-carte p-space-3 sm:p-space-4">
-          <ContactProfils />
+          {/* Formulaire « Particulier » ouvert d'emblée (le plus fréquent) ; un clic change de profil. */}
+          <ContactProfils initial="particulier" />
         </section>
       </div>
     </>

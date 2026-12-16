@@ -18,13 +18,9 @@ type LinkHref = ComponentProps<typeof Link>["href"];
 type Item = { href: LinkHref; cle: string; label: string; color?: string; short?: string; retrait?: boolean; coeur?: boolean; separe?: boolean };
 
 /**
- * En-tête en deux étages :
- *  1. le logo complet (sans sa ligne des terroirs, que l'on écrit en entier juste dessous),
- *     qui défile normalement avec la page ;
- *  2. la barre de navigation, qui reste collée en haut de l'écran. Une fois le logo
- *     sorti de l'écran, la bouteille seule (avatar) apparaît à gauche de la barre.
- * Pas de saut de mise en page : l'en-tête est « collant » avec un décalage égal à la
- * hauteur du premier étage.
+ * En-tête : une seule barre fine, collée en haut de l'écran, identique sur ordinateur et mobile :
+ * la bouteille et le nom à gauche, le menu, puis Espace Pro, FR / EN et Contact à droite.
+ * Au défilement, une ombre légère la détache de la page.
  */
 export function Header({ social, locales, rubriquesPubliees }: { social: Social; locales: readonly Locale[]; rubriquesPubliees: string[] }) {
   const t = useTranslations("nav");
@@ -39,24 +35,13 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  // « Réduit » : le logo est sorti de l'écran, la barre de navigation est collée en haut.
-  const headerRef = useRef<HTMLElement>(null);
-  const logoRowRef = useRef<HTMLDivElement>(null);
+  // Page défilée : ombre légère sous la barre.
   const [compact, setCompact] = useState(false);
   useEffect(() => {
-    const onScroll = () => {
-      const header = headerRef.current;
-      const row = logoRowRef.current;
-      if (!header || !row) return;
-      setCompact(header.getBoundingClientRect().top <= -row.offsetHeight + 1);
-    };
+    const onScroll = () => setCompact(window.scrollY > 8);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   const toItem = (p: { key: NavKey; href: AppPathname }): Item => ({ href: p.href, cle: p.href, label: t(p.key) });
@@ -102,65 +87,19 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
 
   return (
     <MotionConfig reducedMotion="user">
-      <header ref={headerRef} className="sticky top-0 z-40 bg-creme-clair lg:top-[-200px]">
-        {/* Étage 1 (ordinateur) : le logo complet, puis les 4 terroirs écrits en entier.
-            Sur mobile, en-tête compact sur une seule ligne (voir étage 2). */}
-        <div ref={logoRowRef} className="hidden h-[200px] flex-col items-center justify-center lg:flex">
-          <Link href="/" aria-label={t("homeLink")} className="block p-[19px]" tabIndex={compact ? -1 : undefined}>
-            <Image
-              src={logos.sansTerroirs.src}
-              alt=""
-              width={140}
-              height={133}
-              sizes="140px"
-              priority
-              className="h-[133px] w-[140px]"
-            />
-          </Link>
-          <nav aria-label={t("terroirBand")} className="hidden lg:block">
-            <ul className="flex items-center justify-center gap-space-1">
-              {terroirItems.map((item, i) => (
-                <li key={item.cle} className="flex items-center gap-space-1">
-                  {i > 0 && <span aria-hidden="true" className="text-sur-titre-petit text-gris-chaud">·</span>}
-                  <Link
-                    href={item.href}
-                    tabIndex={compact ? -1 : undefined}
-                    aria-current={isActive(item.cle) ? "page" : undefined}
-                    className={`inline-flex items-center gap-[6px] py-1 text-sur-titre-petit transition-colors hover:text-bronze ${
-                      isActive(item.cle) ? "text-bronze" : "text-gris-chaud"
-                    }`}
-                  >
-                    {item.coeur ? <CoeurTroyes className="h-2.5 w-2.5" /> : <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-rond" style={{ backgroundColor: item.color }} />}
-                    {item.short ?? item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        </div>
-
-        {/* Étage 2 : la barre de navigation, collée en haut de l'écran au défilement. */}
+      <header className="sticky top-0 z-40 bg-creme-clair">
         <div
-          className={`border-y border-filet transition-[background-color,box-shadow] duration-300 ${
-            compact ? "bg-creme-clair/95 shadow-[0_6px_18px_rgba(30,30,32,0.05)] backdrop-blur-sm" : "bg-creme-clair"
+          className={`border-b transition-[background-color,box-shadow,border-color] duration-300 ${
+            compact ? "border-transparent bg-creme-clair/95 shadow-[0_6px_18px_rgba(30,30,32,0.06)] backdrop-blur-sm" : "border-filet/60 bg-creme-clair"
           }`}
         >
-          <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-space-2 px-space-2 sm:px-space-4 2xl:max-w-[1440px]">
+          <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-space-2 px-space-2 sm:px-space-4 lg:h-[72px] 2xl:px-space-5">
             <div className="flex min-w-0 items-center gap-space-2">
-              {/* Mobile : logo réduit (la bouteille) et le nom, toujours visibles. */}
-              <Link href="/" aria-label={t("homeLink")} className="flex min-w-0 items-center gap-space-1 lg:hidden">
-                <Image src={logos.avatar.src} alt="" width={40} height={40} sizes="40px" priority className="h-10 w-10 shrink-0" />
-                <span className="truncate text-[1.0625rem] font-bold leading-tight">Champagne de l&apos;Aube</span>
-              </Link>
-              {/* Ordinateur : la bouteille seule, une fois le logo complet sorti de l'écran. */}
-              <Link
-                href="/"
-                aria-label={t("homeLink")}
-                aria-hidden={!compact}
-                tabIndex={compact ? undefined : -1}
-                className={`hidden shrink-0 transition-opacity duration-300 lg:block ${compact ? "opacity-100" : "pointer-events-none opacity-0"}`}
-              >
-                <Image src={logos.avatar.src} alt="" width={44} height={44} sizes="44px" className="h-11 w-11" />
+              {/* La bouteille et le nom, toujours en entier (jamais coupé, même sur un petit téléphone). */}
+              <Link href="/" aria-label={t("homeLink")} className="flex shrink-0 items-center gap-[10px] xl:mr-space-2">
+                <Image src={logos.avatar.src} alt="" width={44} height={44} sizes="44px" priority className="h-9 w-9 shrink-0 min-[400px]:h-10 min-[400px]:w-10 lg:h-11 lg:w-11 xl:h-12 xl:w-12" />
+                {/* Ordinateur (menu complet) : la bouteille seule, pour laisser la place au menu ; le nom est dans son texte alternatif. */}
+                <span className="whitespace-nowrap text-[1rem] font-bold leading-tight min-[400px]:text-[1.0625rem] lg:text-[1.1875rem] xl:hidden">Champagne de l&apos;Aube</span>
               </Link>
 
               {/* Navigation ordinateur */}
@@ -206,7 +145,7 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
                 aria-controls="menu-mobile"
                 onClick={() => setMobileOpen(true)}
               >
-                {t("menu")}
+                <span className="max-[359px]:sr-only">{t("menu")}</span>
                 <BurgerIcon open={false} />
               </button>
             </div>

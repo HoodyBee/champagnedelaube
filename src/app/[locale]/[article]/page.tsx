@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { selectionVide } from "@/lib/selection";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { MarronnierBloc } from "@/components/calendrier/MarronnierBloc";
@@ -81,6 +82,7 @@ export default async function ArticlePage({ params }: Props) {
 
   const t = await getTranslations("mag");
   const tLegal = await getTranslations("legal");
+  const vide = await selectionVide();
   // Rubrique principale : fil d'Ariane, sur-titre et données structurées (l'adresse reste unique).
   const rubrique = a.rubriquePrincipale && labels[a.rubriquePrincipale] ? a.rubriquePrincipale : a.rubriques.find((r) => labels[r]);
   const [aDate] = withDates([a], locale);
@@ -181,11 +183,14 @@ export default async function ArticlePage({ params }: Props) {
                   {t("lienDegustations")}
                 </Link>
               </li>
-              <li>
-                <Link href="/vignerons" className="underline decoration-or underline-offset-4 hover:text-bronze">
-                  {t("lienSelection")}
-                </Link>
-              </li>
+              {/* Sélection encore vide : pas de lien vers une page sans vigneron (Dégustations est juste au-dessus). */}
+              {!vide && (
+                <li>
+                  <Link href="/vignerons" className="underline decoration-or underline-offset-4 hover:text-bronze">
+                    {t("lienSelection")}
+                  </Link>
+                </li>
+              )}
             </ul>
           </div>
         </nav>

@@ -4,6 +4,9 @@ import { SanityImage as Image } from "@/components/ui/SanityImage";
 import type { ReactNode } from "react";
 import { TableauLabels } from "@/components/mag/TableauLabels";
 import { lienLocalise } from "@/i18n/liens";
+import { withSlash } from "@/i18n/metadata";
+import { getPathname } from "@/i18n/navigation";
+import { selectionVide } from "@/lib/selection";
 import type { Locale } from "@/i18n/routing";
 import { localize } from "@/sanity/lib/i18n";
 import { urlFor } from "@/sanity/lib/image";
@@ -31,7 +34,7 @@ const texteDuBloc = (bloc?: PortableTextBlock) =>
   (bloc?.children ?? []).map((c) => (typeof c.text === "string" ? c.text : "")).join("");
 
 /** Affiche un texte enrichi saisi dans Sanity (paragraphes, H2/H3, listes, liens, images). */
-export function RichText({
+export async function RichText({
   value,
   locale,
   className = "",
@@ -44,14 +47,18 @@ export function RichText({
   extras?: Record<string, ReactNode>;
 }) {
   if (!value?.length) return null;
+  // Sélection encore vide : les liens « notre sélection » du texte mènent aux dégustations privées.
+  const redirections = (await selectionVide())
+    ? { [withSlash(getPathname({ href: "/vignerons", locale }))]: withSlash(getPathname({ href: "/tasting-troyes", locale })) }
+    : {};
   return (
     <div className={`space-y-space-2 text-[1.0625rem] ${className}`}>
-      <PortableText value={value} components={components(locale, extras)} />
+      <PortableText value={value} components={components(locale, extras, redirections)} />
     </div>
   );
 }
 
-const components = (locale: Locale, extras?: Record<string, ReactNode>): PortableTextComponents => ({
+const components = (locale: Locale, extras?: Record<string, ReactNode>, redirections: Record<string, string> = {}): PortableTextComponents => ({
   block: {
     // scroll-mt : le titre visé par une ancre n'est pas caché sous l'en-tête fixe.
     h2: ({ children, value }) => (
@@ -71,7 +78,9 @@ const components = (locale: Locale, extras?: Record<string, ReactNode>): Portabl
     strong: ({ children }) => <strong className="font-bold">{children}</strong>,
     link: ({ value, children }) => {
       // Liens internes : adresse exacte dans la langue de la page (/en/winemakers/…).
-      const href: string = lienLocalise(value?.href, locale) ?? "#";
+      const brut: string = lienLocalise(value?.href, locale) ?? "#";
+      const [chemin, suite = ""] = brut.split(/(?=[?#])/);
+      const href = redirections[chemin] ? redirections[chemin] + suite : brut;
       const external = /^https?:/.test(href);
       return (
         <a href={href} className="text-bronze underline" {...(external ? { target: "_blank", rel: "noopener" } : {})}>

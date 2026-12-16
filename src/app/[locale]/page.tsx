@@ -7,7 +7,6 @@ import { MagCard } from "@/components/mag/MagCard";
 import { CatalogueDialog } from "@/components/selection/CatalogueDialog";
 import { ButtonLink } from "@/components/ui/Button";
 import { Chiffres } from "@/components/ui/Chiffres";
-import { Hero } from "@/components/ui/Hero";
 import { LineIcon } from "@/components/ui/LineIcon";
 import { Photo } from "@/components/ui/Photo";
 import { SanityImage as Image } from "@/components/ui/SanityImage";
@@ -70,12 +69,12 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
   // phrase courte et flèche ; le tout cliquable. Texte crème et or sur le fond sombre.
   const listeTerroirs = (
     <>
-      <ul className="max-w-md divide-y divide-creme/15 border-y border-creme/15">
+      <ul className="grid gap-x-space-4 border-t border-creme/15 pt-space-2 sm:grid-cols-2 lg:grid-cols-4 lg:pt-space-3">
         {terroirPages.map((p, i) => {
           const img = fiches[i].image;
           return (
             <li key={p.key}>
-              <Link href={p.href} className="group flex items-center gap-space-2 py-space-1">
+              <Link href={p.href} className="group flex items-center gap-space-2 py-space-1 lg:py-0">
                 <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-rond ring-2 ring-offset-2 ring-offset-[#112033]" style={{ ["--tw-ring-color" as string]: `var(--color-${terroirs[p.key].color})` }}>
                   {img ? (
                     <Image src={img.src} alt="" fill sizes="48px" className="object-cover" style={img.position ? { objectPosition: img.position } : undefined} />
@@ -91,7 +90,7 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
           );
         })}
       </ul>
-      <Link href={nav.terroirHub.href} className="mt-space-2 inline-flex min-h-11 items-center gap-1 text-sur-titre-petit text-or underline decoration-or/60 underline-offset-4 hover:text-creme">
+      <Link href={nav.terroirHub.href} className="mt-space-3 inline-flex min-h-11 items-center gap-1 text-sur-titre-petit text-or underline decoration-or/60 underline-offset-4 hover:text-creme">
         {t("terroirsCta")} <span aria-hidden="true">→</span>
       </Link>
     </>
@@ -134,35 +133,37 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
-      {/* 1. La promesse */}
-      <Hero
-        surTitre={a.hero.surTitre ?? t("heroSurTitre")}
-        titre={a.hero.titre ?? t("heroTitre")}
-        intro={a.hero.intro ?? t("heroIntro")}
-        image={a.hero.image}
-        placeholder="sobre"
-        placeholderText={t("photoAVenir")}
-        actions={
-          <>
-            <ButtonLink href={{ pathname: nav.particuliers[0].href, hash: "organiser" }}>{a.heroCtaDegustation ?? t("heroCtaDegustation")}</ButtonLink>
-            {/* « Notre démarche » : seulement une fois la page publiée dans le Studio. */}
-            {demarche && (
-              <ButtonLink href="/notre-demarche" variant="secondaire">
-                {t("heroCtaDemarche")}
-              </ButtonLink>
-            )}
-          </>
-        }
-      />
-      {/* Nos terroirs en un coup d'œil : la vidéo de la carte, dans une section aux teintes de la vidéo
-          (elle s'y fond, sans bord), avec les terroirs cliquables et leur liste. */}
-      <section aria-labelledby="carte-video-titre" className="bg-[linear-gradient(180deg,#0D1929_0%,#112033_50%,#121C28_100%)] text-creme [&_:focus-visible]:outline-or">
-        <div className="mx-auto grid max-w-7xl items-center gap-space-3 px-space-2 py-space-4 sm:px-space-4 lg:grid-cols-[1fr_1.45fr] lg:gap-space-5 lg:py-[56px]">
+      {/* 1. Ouverture : le texte, puis la carte vidéo des terroirs en grand (elle se charge après le texte).
+          Sur ordinateur, côte à côte ; sur mobile, le texte puis la carte juste dessous.
+          Titre et texte : Studio (Accueil > Ouverture) ; sinon les textes par défaut. */}
+      <section aria-labelledby="accueil-titre" className="bg-[linear-gradient(180deg,#0D1929_0%,#112033_55%,#121C28_100%)] text-creme [&_:focus-visible]:outline-or">
+        <div className="mx-auto grid max-w-[1440px] items-center gap-space-4 px-space-2 pb-space-3 pt-space-4 sm:px-space-4 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.3fr)] lg:gap-space-5 lg:pb-space-4 lg:pt-space-5 xl:px-space-5">
           <div>
-            <p className="text-sur-titre text-or">{t("terroirsSurTitre")}</p>
-            <h2 id="carte-video-titre" className="mt-space-1 text-titre-section text-creme sm:text-[2rem]">{t("videoTitre")}</h2>
-            <p className="mt-space-2 max-w-md text-[1.0625rem] text-creme/85">{t("videoPhrase")}</p>
-            <div className="hidden lg:block">{listeTerroirs}</div>
+            {a.hero.surTitre && <p className="mb-space-2 text-sur-titre text-or">{a.hero.surTitre}</p>}
+            <h1 id="accueil-titre" className="text-balance text-[2.375rem] font-bold leading-[1.08] text-creme sm:text-[3rem] xl:text-[3.5rem]">
+              {a.hero.titre ?? t("heroTitre")}
+            </h1>
+            <p className="mt-space-3 max-w-xl text-[1.0625rem] leading-relaxed text-creme/85 sm:text-[1.1875rem]">{a.hero.intro ?? t("heroIntro")}</p>
+            {/* Signature : mène à « Notre démarche » quand la page est publiée. */}
+            <p className="mt-space-2 text-[1.5rem] italic text-or">
+              {demarche ? (
+                <Link href="/notre-demarche" className="hover:text-champagne">
+                  {t("heroSignature")}
+                </Link>
+              ) : (
+                t("heroSignature")
+              )}
+            </p>
+            <div className="mt-space-4 flex flex-col gap-space-1 sm:flex-row sm:flex-wrap">
+              <ButtonLink href={{ pathname: nav.particuliers[0].href, hash: "organiser" }} variant="clair">
+                {a.heroCtaDegustation ?? t("heroCtaDegustation")}
+              </ButtonLink>
+              {demarche && (
+                <ButtonLink href="/notre-demarche" variant="contourClair">
+                  {t("heroCtaDemarche")}
+                </ButtonLink>
+              )}
+            </div>
           </div>
           <div>
             <TerroirsVideo
@@ -172,11 +173,12 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
               terroirs={terroirPages.map((p) => ({ key: p.key, label: p.label, url: withSlash(getPathname({ href: p.href, locale })), color: `var(--color-${terroirs[p.key].color})` }))}
               troyes={{ label: t("videoTroyes"), url: withSlash(getPathname({ href: "/champagne-troyes", locale })) }}
               textes={{ revoir: t("videoRevoir"), consigne: t("videoConsigne"), voir: t.raw("videoVoir") as string }}
+              prioritaire
             />
-            {/* Mobile : la carte, puis la liste enrichie en dessous */}
-            <div className="mt-space-3 lg:hidden">{listeTerroirs}</div>
           </div>
         </div>
+        {/* Les 4 terroirs, avec leur photo ronde, sous la carte. */}
+        <div className="mx-auto max-w-[1440px] px-space-2 pb-space-4 sm:px-space-4 lg:pb-space-5 xl:px-space-5">{listeTerroirs}</div>
       </section>
 
       <Chiffres items={chiffres} />
@@ -186,8 +188,8 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
 
       {/* 3. Dégustations privées : section immersive, bien repérable */}
       <Section id="degustations-privees" fond={fond("degustations")}>
-        <div className="grid items-center gap-space-4 lg:grid-cols-[1.15fr_1fr] lg:gap-space-5">
-          <Photo image={a.degustationImage} ratio="4/3" sizes="(min-width: 1024px) 55vw, 100vw" placeholder="sobre" placeholderText={t("photoAVenir")} />
+        <div className="grid items-center gap-space-4 lg:grid-cols-[1.4fr_1fr] lg:gap-[96px]">
+          <Photo image={a.degustationImage} ratio="4/3" sizes="(min-width: 1024px) 60vw, 100vw" placeholder="sobre" placeholderText={t("photoAVenir")} />
           <div>
             <LineIcon name="degustation" size={32} className="text-or" />
             <h2 className="mt-space-2 text-titre-section sm:text-[2.25rem]">{a.degustationTitre ?? t("degustTitre")}</h2>
@@ -251,14 +253,14 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
 
       {/* 6. Espace Pro & Entreprises */}
       <Section id="pro" fond={fond("pro")} surTitre={t("proSurTitre")} titre={t("proTitre")} intro={t("proIntro")}>
-        <div className="grid gap-space-3 md:grid-cols-2">
+        <div className="grid gap-space-4 md:grid-cols-2 lg:gap-[96px]">
           {(
             [
               ["proCarte", "tarif", nav.pro[0].href],
               ["entCarte", "coffret", nav.entreprises.href],
             ] as const
           ).map(([k, icone, href]) => (
-            <div key={k} className="flex flex-col rounded-carte border border-filet bg-blanc p-space-3 sm:p-space-4">
+            <div key={k} className="flex flex-col border-t border-or/50 pt-space-3">
               <LineIcon name={icone} size={32} className="text-or" />
               <h3 className="mt-space-2 text-[1.5rem] font-bold leading-tight">{t(`${k}Titre`)}</h3>
               <p className="mt-space-1 flex-1 text-gris-chaud">{t(`${k}Texte`)}</p>
@@ -322,9 +324,9 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
 
       {/* 8. Dernier appel : le motif vitrail, en décor discret */}
       <Section id="contact">
-        <div className="vitrail relative overflow-hidden rounded-carte border border-filet px-space-3 py-space-5 text-center sm:px-space-5">
+        <div className="vitrail relative overflow-hidden rounded-carte px-space-3 py-space-5 text-center sm:px-space-5 lg:py-[96px]">
           <div className="relative mx-auto max-w-2xl rounded-carte bg-creme-clair/90 px-space-3 py-space-4 sm:px-space-5">
-            <h2 className="text-titre-section sm:text-[2rem]">{t("finalTitre")}</h2>
+            <h2 className="text-titre-section sm:text-[2rem] lg:text-[2.5rem]">{t("finalTitre")}</h2>
             <p className="mx-auto mt-space-2 max-w-xl text-[1.0625rem] text-gris-chaud">{t("finalTexte")}</p>
             <div className="mt-space-3 flex flex-col items-center justify-center gap-space-1 sm:flex-row">
               <ButtonLink href={nav.contact.href}>{t("finalCta")}</ButtonLink>

@@ -59,11 +59,10 @@
   }
 }
 
-/* Touche de chaleur : fond crème très clair, toujours bordé d'un filet doré
-   pour se détacher du blanc. Utilisation : class="surface-chaude rounded-carte". */
+/* Touche de chaleur : fond crème très clair, sans cadre (allègement de décembre 2026 : moins de
+   filets, plus d'espace). Utilisation : class="surface-chaude rounded-carte". */
 @utility surface-chaude {
   background-color: var(--color-creme-clair);
-  border: 1px solid var(--color-filet);
 }
 
 /* Sur-titre en petite taille (bandeau des terroirs) : Inter, capitales espacées. */

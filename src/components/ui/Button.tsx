@@ -1,7 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 
-type Variant = "primaire" | "secondaire" | "clair";
+type Variant = "primaire" | "secondaire" | "clair" | "contourClair";
 
 const styles: Record<Variant, string> = {
   // Anthracite plein : l'action principale de la section.
@@ -10,6 +10,8 @@ const styles: Record<Variant, string> = {
   secondaire: "border border-anthracite text-anthracite hover:bg-anthracite hover:text-blanc",
   // Sur fond sombre ou photo.
   clair: "bg-blanc text-anthracite hover:bg-creme-clair",
+  // Contour clair, sur fond sombre : action secondaire.
+  contourClair: "border border-creme/50 text-creme hover:border-creme hover:bg-creme hover:text-anthracite",
 };
 
 export const buttonClass = (variant: Variant = "primaire", className = "") =>
