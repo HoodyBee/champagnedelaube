@@ -148,9 +148,10 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
           <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-space-2 px-space-2 sm:px-space-4 2xl:max-w-[1440px]">
             <div className="flex min-w-0 items-center gap-space-2">
               {/* Mobile : logo réduit (la bouteille) et le nom, toujours visibles. */}
-              <Link href="/" aria-label={t("homeLink")} className="flex min-w-0 items-center gap-space-1 lg:hidden">
-                <Image src={logos.avatar.src} alt="" width={40} height={40} sizes="40px" priority className="h-10 w-10 shrink-0" />
-                <span className="truncate text-[1.0625rem] font-bold leading-tight">Champagne de l&apos;Aube</span>
+              <Link href="/" aria-label={t("homeLink")} className="flex shrink-0 items-center gap-[10px] lg:hidden">
+                <Image src={logos.avatar.src} alt="" width={40} height={40} sizes="40px" priority className="h-9 w-9 shrink-0 min-[400px]:h-10 min-[400px]:w-10" />
+                {/* Jamais coupé, même sur un petit téléphone (320 px). */}
+                <span className="whitespace-nowrap text-[1rem] font-bold leading-tight min-[400px]:text-[1.0625rem]">Champagne de l&apos;Aube</span>
               </Link>
               {/* Ordinateur : la bouteille seule, une fois le logo complet sorti de l'écran. */}
               <Link
@@ -206,7 +207,7 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
                 aria-controls="menu-mobile"
                 onClick={() => setMobileOpen(true)}
               >
-                {t("menu")}
+                <span className="max-[359px]:sr-only">{t("menu")}</span>
                 <BurgerIcon open={false} />
               </button>
             </div>

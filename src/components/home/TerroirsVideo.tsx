@@ -35,6 +35,8 @@ export function TerroirsVideo({
   terroirs,
   troyes,
   textes,
+  prioritaire = false,
+  clair = false,
 }: {
   video: string;
   poster: string;
@@ -43,6 +45,10 @@ export function TerroirsVideo({
   troyes: { label: string; url: string };
   /** voir : modèle avec « {nom} », ex. « {nom} : découvrir ce terroir ». */
   textes: { revoir: string; consigne: string; voir: string };
+  /** En haut de page : l'image fixe de la carte se charge tout de suite (la vidéo, elle, attend la fin du chargement). */
+  prioritaire?: boolean;
+  /** Sur fond clair : carte dans un cadre arrondi avec ombre douce, sans fondu sur les bords. */
+  clair?: boolean;
 }) {
   const router = useRouter();
   const boite = useRef<HTMLDivElement>(null);
@@ -113,9 +119,9 @@ export function TerroirsVideo({
     <div>
       <div
         ref={boite}
-        className="relative aspect-[4/3] w-full [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,#000_2.5%,#000_97.5%,transparent),linear-gradient(to_bottom,transparent,#000_3%,#000_97%,transparent)]"
+        className={`relative aspect-[4/3] w-full ${clair ? "overflow-hidden rounded-carte bg-[#0D1929] shadow-[0_24px_60px_-18px_rgba(30,30,32,0.45)]" : "[mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,#000_2.5%,#000_97.5%,transparent),linear-gradient(to_bottom,transparent,#000_3%,#000_97%,transparent)]"}`}
       >
-        <SanityImage src={poster} alt={alt} fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-contain" />
+        <SanityImage src={poster} alt={alt} fill sizes="(min-width: 1024px) 60vw, 100vw" priority={prioritaire} className="object-contain" />
         {charger && (
           <video
             ref={lecteur}
@@ -180,8 +186,8 @@ export function TerroirsVideo({
         )}
       </div>
       {/* Consigne bien lisible : crème sur fond sombre, taille de texte courant, petite main dorée. */}
-      <p className="mt-space-2 flex items-center justify-center gap-space-1 text-center text-[1rem] font-bold leading-snug text-creme sm:text-[1.0625rem]">
-        <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 shrink-0 text-or" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+      <p className={`mt-space-2 flex items-center justify-center gap-space-1 text-center text-[1rem] font-bold leading-snug sm:text-[1.0625rem] ${clair ? "text-anthracite" : "text-creme"}`}>
+        <svg aria-hidden="true" viewBox="0 0 24 24" className={`h-5 w-5 shrink-0 ${clair ? "text-bronze" : "text-or"}`} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
           <path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.9-2.5L4 15.4a1.5 1.5 0 0 1 2.3-1.9L9 16" />
         </svg>
         {textes.consigne}

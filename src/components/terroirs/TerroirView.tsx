@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { selectionVide } from "@/lib/selection";
 import { DansLeMag } from "@/components/mag/DansLeMag";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
@@ -32,6 +33,7 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
   const t = await getTerroir(cle, locale);
   const tT = await getTranslations("terroirPage");
   const tNav = await getTranslations("nav");
+  const vide = await selectionVide();
   const tC = await getTranslations("cepagesPage");
   const couleur = `var(--color-${terroirs[cle].color})`;
 
@@ -163,7 +165,8 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
         </div>
         <div className="mt-space-4 flex flex-col items-center justify-center gap-space-1 sm:flex-row">
           <ButtonLink href={nav.particuliers[0].href}>{tNav("tasting")}</ButtonLink>
-          <ButtonLink href={nav.vignerons.href} variant="secondaire">{tNav("vignerons")}</ButtonLink>
+          {/* Sélection encore vide : pas de bouton vers une page sans vigneron (le bouton Dégustations est à côté). */}
+          {!vide && <ButtonLink href={nav.vignerons.href} variant="secondaire">{tNav("vignerons")}</ButtonLink>}
           <ButtonLink href={nav.pro[0].href} variant="secondaire">{tT("offrePro")}</ButtonLink>
         </div>
       </Section>

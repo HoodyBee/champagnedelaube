@@ -93,7 +93,7 @@
     }
   },
   "home": {
-    "heroTitre": "Les champagnes de l'Aube, révélés par ceux qui les font.",
+    "heroTitre": "L'Aube, l'autre grand terroir du champagne",
     "pro": {
       "surTitre": "Restaurants · Cavistes · Hôtels",
       "titre": "Professionnels",
@@ -132,7 +132,7 @@
     },
     "metaTitle": "Champagnes de vignerons de la Côte des Bar | Champagne de l'Aube",
     "metaDescription": "Une sélection de vignerons indépendants de la Côte des Bar, des Riceys, de Montgueux et de Villenauxe-la-Grande, avec un interlocuteur unique à Troyes.",
-    "heroIntro": "Dégustations privées à Troyes ou chez vous, sélection de champagnes de vignerons indépendants : je vous fais découvrir les cuvées de caractère de l'Aube, et ceux qui les font.",
+    "heroIntro": "Des ruelles médiévales de Troyes à la colline de Montgueux, jusqu'aux coteaux escarpés de la Côte des Bar, l'Aube cultive un art de vivre généreux. Épicurien dans l'âme, j'ai été touché par l'histoire et le travail de ses vignerons indépendants, et j'ai eu un vrai coup de cœur pour leurs champagnes de caractère. Je vous les fais découvrir, lors de dégustations à Troyes ou chez vous.",
     "heroCtaTerroir": "Découvrir le terroir",
     "entreesTitre": "Pour qui ?",
     "terroirSurTitre": "Le terroir",
@@ -207,7 +207,8 @@
     "videoVoir": "{nom} : découvrir ce terroir",
     "videoAlt": "Carte de l'Aube vue du ciel : les quatre terroirs de champagne, Villenauxe-la-Grande au nord-ouest, Montgueux près de Troyes, la Côte des Bar au sud-est et Les Riceys au sud. Images Google Earth.",
     "videoTroyes": "Troyes, capitale de l'Aube",
-    "heroCtaDemarche": "Notre démarche"
+    "heroCtaDemarche": "Notre démarche",
+    "heroSignature": "— Julien"
   },
   "pro": {
     "arguments": {
@@ -417,7 +418,7 @@
     },
     "vigneron": "Vous êtes vigneron ? Présentez-nous votre domaine",
     "metaTitle": "Nous contacter à Troyes : vignerons, pros et particuliers",
-    "notreDemarcheLien": "Qui suis-je ? Mon parcours"
+    "notreDemarcheLien": "Notre démarche"
   },
   "newsletter": {
     "bar": {
@@ -717,7 +718,7 @@
     "partenariatTexte": "Vous êtes un établissement (bar, restaurant, caviste, hôtel) et vous souhaitez faire un partenariat avec nous ? N'hésitez pas à nous contacter : on en parle volontiers autour d'un verre… de champagne, évidemment.",
     "partenariatCta": "Proposer un partenariat",
     "presentation2": "Ici, pas de cours magistral ni de jargon : on goûte, on échange, on rit, et chacun repart avec ses préférences. Simple curieux, amoureux du champagne ou fin connaisseur : chacun y trouve son bonheur, et les passionnés auront de quoi discuter. Et à l'issue de la dégustation, si une cuvée vous fait craquer, c'est la meilleure occasion pour commander vos bouteilles en direct auprès du vigneron, sans pression ni obligation d'achat.",
-    "notreDemarcheLien": "Qui suis-je ? Mon parcours"
+    "notreDemarcheLien": "Notre démarche"
   },
   "evenementsPage": {
     "metaTitle": "Champagne de mariage à Troyes et dans l'Aube : nos conseils",
@@ -1023,7 +1024,6 @@
     "selectionTexte": "Les champagnes de vignerons que nous avons choisis, terroir par terroir.",
     "selectionBouton": "Voir notre sélection",
     "tastingBouton": "Le découvrir en dégustation",
-    "sourcesNote": "Chaque fait de cette page est recoupé par au moins deux sources. Les chiffres qui divergent d'une source à l'autre ne sont pas donnés.",
     "illustration": "Photo d'illustration",
     "intro": "Le champagne naît de huit cépages autorisés par l'appellation : trois grands, le pinot noir, le chardonnay et le meunier, et cinq plus rares. Dans l'Aube, le pinot noir est majoritaire dans la [Côte des Bar](/la-cote-des-bar), tandis que le chardonnay domine à [Montgueux](/montgueux) et à [Villenauxe-la-Grande](/villenauxe-la-grande). Pour les goûter, rejoignez l'une de [nos dégustations](/tasting-troyes) ou découvrez [notre sélection](/vignerons).",
     "gouterTitre": "Envie de le découvrir ?",

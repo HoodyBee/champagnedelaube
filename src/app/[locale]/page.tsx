@@ -7,7 +7,6 @@ import { MagCard } from "@/components/mag/MagCard";
 import { CatalogueDialog } from "@/components/selection/CatalogueDialog";
 import { ButtonLink } from "@/components/ui/Button";
 import { Chiffres } from "@/components/ui/Chiffres";
-import { Hero } from "@/components/ui/Hero";
 import { LineIcon } from "@/components/ui/LineIcon";
 import { Photo } from "@/components/ui/Photo";
 import { SanityImage as Image } from "@/components/ui/SanityImage";
@@ -68,30 +67,31 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
 
   // Liste des terroirs de la section vidéo : petite photo ronde (celle de la page du terroir), nom,
   // phrase courte et flèche ; le tout cliquable. Texte crème et or sur le fond sombre.
+  // Les 4 terroirs sous la carte : photo ronde (celle de la page du terroir), nom, phrase courte et flèche.
   const listeTerroirs = (
     <>
-      <ul className="max-w-md divide-y divide-creme/15 border-y border-creme/15">
+      <ul className="grid gap-x-space-4 border-t border-filet pt-space-2 sm:grid-cols-2 lg:grid-cols-4 lg:pt-space-3">
         {terroirPages.map((p, i) => {
           const img = fiches[i].image;
           return (
             <li key={p.key}>
               <Link href={p.href} className="group flex items-center gap-space-2 py-space-1">
-                <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-rond ring-2 ring-offset-2 ring-offset-[#112033]" style={{ ["--tw-ring-color" as string]: `var(--color-${terroirs[p.key].color})` }}>
+                <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-rond ring-2 ring-offset-2 ring-offset-creme-clair" style={{ ["--tw-ring-color" as string]: `var(--color-${terroirs[p.key].color})` }}>
                   {img ? (
-                    <Image src={img.src} alt="" fill sizes="48px" className="object-cover" style={img.position ? { objectPosition: img.position } : undefined} />
+                    <Image src={img.src} alt="" fill sizes="64px" className="object-cover" style={img.position ? { objectPosition: img.position } : undefined} />
                   ) : null}
                 </span>
                 <span className="flex min-w-0 flex-1 flex-col">
-                  <span className="font-bold leading-snug text-creme group-hover:text-or">{p.label}</span>
-                  <span className="text-[0.875rem] leading-snug text-creme/75">{t(`terroirsCartes.${p.key}`)}</span>
+                  <span className="font-bold leading-snug text-anthracite group-hover:text-bronze">{p.label}</span>
+                  <span className="text-[0.9375rem] leading-snug text-gris-chaud">{t(`terroirsCartes.${p.key}`)}</span>
                 </span>
-                <span aria-hidden="true" className="text-or transition-transform group-hover:translate-x-0.5">→</span>
+                <span aria-hidden="true" className="text-bronze transition-transform group-hover:translate-x-0.5">→</span>
               </Link>
             </li>
           );
         })}
       </ul>
-      <Link href={nav.terroirHub.href} className="mt-space-2 inline-flex min-h-11 items-center gap-1 text-sur-titre-petit text-or underline decoration-or/60 underline-offset-4 hover:text-creme">
+      <Link href={nav.terroirHub.href} className="mt-space-2 inline-flex min-h-11 items-center gap-1 text-sur-titre-petit text-anthracite underline decoration-or underline-offset-4 hover:text-bronze">
         {t("terroirsCta")} <span aria-hidden="true">→</span>
       </Link>
     </>
@@ -134,35 +134,40 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
-      {/* 1. La promesse */}
-      <Hero
-        surTitre={a.hero.surTitre ?? t("heroSurTitre")}
-        titre={a.hero.titre ?? t("heroTitre")}
-        intro={a.hero.intro ?? t("heroIntro")}
-        image={a.hero.image}
-        placeholder="sobre"
-        placeholderText={t("photoAVenir")}
-        actions={
-          <>
-            <ButtonLink href={{ pathname: nav.particuliers[0].href, hash: "organiser" }}>{a.heroCtaDegustation ?? t("heroCtaDegustation")}</ButtonLink>
-            {/* « Notre démarche » : seulement une fois la page publiée dans le Studio. */}
-            {demarche && (
-              <ButtonLink href="/notre-demarche" variant="secondaire">
-                {t("heroCtaDemarche")}
-              </ButtonLink>
-            )}
-          </>
-        }
-      />
-      {/* Nos terroirs en un coup d'œil : la vidéo de la carte, dans une section aux teintes de la vidéo
-          (elle s'y fond, sans bord), avec les terroirs cliquables et leur liste. */}
-      <section aria-labelledby="carte-video-titre" className="bg-[linear-gradient(180deg,#0D1929_0%,#112033_50%,#121C28_100%)] text-creme [&_:focus-visible]:outline-or">
-        <div className="mx-auto grid max-w-7xl items-center gap-space-3 px-space-2 py-space-4 sm:px-space-4 lg:grid-cols-[1fr_1.45fr] lg:gap-space-5 lg:py-[56px]">
+      {/* 1. Ouverture, sur fond clair : le texte de Julien à gauche, la carte vidéo cliquable à droite
+          (dans un cadre arrondi, sans fondu), puis les 4 terroirs. Sur mobile : le texte, puis la carte.
+          L'image fixe de la carte s'affiche tout de suite ; la vidéo démarre après le chargement de la page.
+          Titre et texte : Studio (Accueil > Ouverture) ; sinon les textes par défaut. */}
+      <section aria-labelledby="accueil-titre" className="relative overflow-hidden bg-creme-clair">
+        {/* Fond : illustration originale (coteaux et rangs de vignes au trait doré, dans l'esprit des lignes
+            de relief de la carte), très légère. Fichier : public/illustrations/coteaux-vignes.svg,
+            dessiné par scripts/illustration-coteaux.py. */}
+        <div aria-hidden="true" className="absolute inset-0 bg-[url('/illustrations/coteaux-vignes.svg')] bg-cover bg-bottom bg-no-repeat" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-space-4 px-space-2 pb-space-3 pt-space-4 sm:px-space-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-space-5 lg:pt-space-5">
           <div>
-            <p className="text-sur-titre text-or">{t("terroirsSurTitre")}</p>
-            <h2 id="carte-video-titre" className="mt-space-1 text-titre-section text-creme sm:text-[2rem]">{t("videoTitre")}</h2>
-            <p className="mt-space-2 max-w-md text-[1.0625rem] text-creme/85">{t("videoPhrase")}</p>
-            <div className="hidden lg:block">{listeTerroirs}</div>
+            {a.hero.surTitre && <p className="mb-space-2 text-sur-titre text-bronze">{a.hero.surTitre}</p>}
+            <h1 id="accueil-titre" className="text-balance text-titre-post">
+              {a.hero.titre ?? t("heroTitre")}
+            </h1>
+            <p className="mt-space-3 max-w-xl text-[1.125rem] leading-relaxed text-anthracite/85">{a.hero.intro ?? t("heroIntro")}</p>
+            {/* Signature : mène à « Notre démarche » quand la page est publiée. */}
+            <p className="mt-space-2 text-[1.5rem] italic text-bronze">
+              {demarche ? (
+                <Link href="/notre-demarche" className="hover:text-anthracite">
+                  {t("heroSignature")}
+                </Link>
+              ) : (
+                t("heroSignature")
+              )}
+            </p>
+            <div className="mt-space-4 flex flex-col gap-space-1 sm:flex-row sm:flex-wrap">
+              <ButtonLink href={{ pathname: nav.particuliers[0].href, hash: "organiser" }}>{a.heroCtaDegustation ?? t("heroCtaDegustation")}</ButtonLink>
+              {demarche && (
+                <ButtonLink href="/notre-demarche" variant="secondaire">
+                  {t("heroCtaDemarche")}
+                </ButtonLink>
+              )}
+            </div>
           </div>
           <div>
             <TerroirsVideo
@@ -172,11 +177,12 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
               terroirs={terroirPages.map((p) => ({ key: p.key, label: p.label, url: withSlash(getPathname({ href: p.href, locale })), color: `var(--color-${terroirs[p.key].color})` }))}
               troyes={{ label: t("videoTroyes"), url: withSlash(getPathname({ href: "/champagne-troyes", locale })) }}
               textes={{ revoir: t("videoRevoir"), consigne: t("videoConsigne"), voir: t.raw("videoVoir") as string }}
+              prioritaire
+              clair
             />
-            {/* Mobile : la carte, puis la liste enrichie en dessous */}
-            <div className="mt-space-3 lg:hidden">{listeTerroirs}</div>
           </div>
         </div>
+        <div className="relative mx-auto max-w-7xl px-space-2 pb-space-4 sm:px-space-4 lg:pb-space-5">{listeTerroirs}</div>
       </section>
 
       <Chiffres items={chiffres} />
