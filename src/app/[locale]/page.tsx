@@ -139,13 +139,10 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
           L'image fixe de la carte s'affiche tout de suite ; la vidéo démarre après le chargement de la page.
           Titre et texte : Studio (Accueil > Ouverture) ; sinon les textes par défaut. */}
       <section aria-labelledby="accueil-titre" className="relative overflow-hidden bg-creme-clair">
-        {a.hero.image && (
-          // Photo de vignes (Studio : Accueil > Ouverture > image) derrière tout le haut de page, adoucie par un voile crème.
-          <div aria-hidden="true" className="absolute inset-0">
-            <Image src={a.hero.image.src} alt="" fill sizes="100vw" className="object-cover" style={a.hero.image.position ? { objectPosition: a.hero.image.position } : undefined} />
-            <div className="absolute inset-0 bg-creme-clair/[0.86]" />
-          </div>
-        )}
+        {/* Fond : illustration originale (coteaux et rangs de vignes au trait doré, dans l'esprit des lignes
+            de relief de la carte), très légère. Fichier : public/illustrations/coteaux-vignes.svg,
+            dessiné par scripts/illustration-coteaux.py. */}
+        <div aria-hidden="true" className="absolute inset-0 bg-[url('/illustrations/coteaux-vignes.svg')] bg-cover bg-bottom bg-no-repeat" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-space-4 px-space-2 pb-space-3 pt-space-4 sm:px-space-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-space-5 lg:pt-space-5">
           <div>
             {a.hero.surTitre && <p className="mb-space-2 text-sur-titre text-bronze">{a.hero.surTitre}</p>}
