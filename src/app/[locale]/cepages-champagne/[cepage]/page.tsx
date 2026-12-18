@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { selectionVide } from "@/lib/selection";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CepagePastille } from "@/components/brand/CepagePastille";
@@ -59,7 +58,6 @@ export default async function CepageDetailPage({ params }: Props) {
   const [c, vignerons] = await Promise.all([getCepage(cepage, locale), getVignerons(locale)]);
   const t = await getTranslations("cepagesPage");
   const tNav = await getTranslations("nav");
-  const vide = await selectionVide();
   // Uniquement nos vignerons PARTENAIRES qui cultivent ce cépage.
   const partenaires = vignerons.filter((v) => v.partenaire && v.cepages.includes(cepage));
   const terroirsLies = c.terroirs.map((k) => terroirPages.find((p) => p.key === k)!).filter(Boolean);
@@ -110,6 +108,7 @@ export default async function CepageDetailPage({ params }: Props) {
                 </section>
               ))
             )}
+            <p className="mt-space-4 text-legende text-gris-chaud">{t("sourcesNote")}</p>
           </div>
           <div className="space-y-space-4 lg:pt-space-2">
             {terroirsLies.length > 0 && (
@@ -131,9 +130,8 @@ export default async function CepageDetailPage({ params }: Props) {
               <h2 className="text-sur-titre text-bronze">{t("selectionTitre")}</h2>
               <p className="mt-space-1 text-gris-chaud">{t("selectionTexte")}</p>
               <div className="mt-space-2 flex flex-col gap-space-1">
-                {/* Sélection encore vide : le bouton Dégustations devient le bouton principal. */}
-                {!vide && <ButtonLink href={nav.vignerons.href}>{t("selectionBouton")}</ButtonLink>}
-                <ButtonLink href={nav.particuliers[0].href} variant={vide ? "primaire" : "secondaire"}>{t("tastingBouton")}</ButtonLink>
+                <ButtonLink href={nav.vignerons.href}>{t("selectionBouton")}</ButtonLink>
+                <ButtonLink href={nav.particuliers[0].href} variant="secondaire">{t("tastingBouton")}</ButtonLink>
               </div>
             </div>
           </div>

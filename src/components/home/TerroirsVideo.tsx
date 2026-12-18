@@ -35,7 +35,6 @@ export function TerroirsVideo({
   terroirs,
   troyes,
   textes,
-  prioritaire = false,
 }: {
   video: string;
   poster: string;
@@ -44,8 +43,6 @@ export function TerroirsVideo({
   troyes: { label: string; url: string };
   /** voir : modèle avec « {nom} », ex. « {nom} : découvrir ce terroir ». */
   textes: { revoir: string; consigne: string; voir: string };
-  /** En haut de page : l'image fixe de la carte se charge tout de suite (la vidéo, elle, attend la fin du chargement). */
-  prioritaire?: boolean;
 }) {
   const router = useRouter();
   const boite = useRef<HTMLDivElement>(null);
@@ -118,7 +115,7 @@ export function TerroirsVideo({
         ref={boite}
         className="relative aspect-[4/3] w-full [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,#000_2.5%,#000_97.5%,transparent),linear-gradient(to_bottom,transparent,#000_3%,#000_97%,transparent)]"
       >
-        <SanityImage src={poster} alt={alt} fill sizes="(min-width: 1024px) 60vw, 100vw" priority={prioritaire} className="object-contain" />
+        <SanityImage src={poster} alt={alt} fill sizes="(min-width: 1024px) 58vw, 100vw" className="object-contain" />
         {charger && (
           <video
             ref={lecteur}

@@ -32,7 +32,7 @@ export function NewsletterBar() {
 
   return (
     <aside aria-label={t("cta")} className="nl-bar bg-bleu-nuit text-creme" data-nosnippet>
-      <div className="relative mx-auto flex min-h-8 max-w-7xl items-center justify-center px-space-5 py-[3px] text-center">
+      <div className="relative mx-auto flex min-h-9 max-w-7xl items-center justify-center px-space-5 py-1 text-center">
         <p className="text-sur-titre-petit">
           <span className="hidden sm:inline">{t("text")} </span>
           <Link href="/newsletter" className="whitespace-nowrap text-champagne underline decoration-or underline-offset-4 hover:text-blanc">

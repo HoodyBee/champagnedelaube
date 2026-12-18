@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { selectionVide } from "@/lib/selection";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CepagePastille } from "@/components/brand/CepagePastille";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
@@ -29,7 +28,6 @@ export default async function CepagesPage({ params }: PageProps<"/[locale]/cepag
   const { paragrapheEnBloc } = await import("@/lib/terroirs-contenu");
   const t = await getTranslations("cepagesPage");
   const tNav = await getTranslations("nav");
-  const vide = await selectionVide();
 
   const carte = (c: CepagePage) => (
     <li key={c.cle} id={c.cle} className="scroll-mt-28 flex flex-col rounded-carte border border-filet bg-blanc p-space-3">
@@ -71,13 +69,13 @@ export default async function CepagesPage({ params }: PageProps<"/[locale]/cepag
             </div>
           );
         })}
+        <p className="mx-auto mt-space-4 max-w-3xl text-center text-legende text-gris-chaud">{t("sourcesNote")}</p>
       </Section>
 
       <Section fond="chaude">
         <div className="flex flex-col items-center justify-center gap-space-1 sm:flex-row">
           <ButtonLink href={nav.particuliers[0].href}>{t("tastingBouton")}</ButtonLink>
-          {/* Sélection encore vide : pas de bouton vers une page sans vigneron. */}
-          {!vide && <ButtonLink href={nav.vignerons.href} variant="secondaire">{t("selectionBouton")}</ButtonLink>}
+          <ButtonLink href={nav.vignerons.href} variant="secondaire">{t("selectionBouton")}</ButtonLink>
           <ButtonLink href={nav.terroirHub.href} variant="secondaire">{tNav("terroirHubLink")}</ButtonLink>
         </div>
       </Section>

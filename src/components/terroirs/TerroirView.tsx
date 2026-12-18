@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { selectionVide } from "@/lib/selection";
 import { DansLeMag } from "@/components/mag/DansLeMag";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
@@ -33,30 +32,25 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
   const t = await getTerroir(cle, locale);
   const tT = await getTranslations("terroirPage");
   const tNav = await getTranslations("nav");
-  const vide = await selectionVide();
   const tC = await getTranslations("cepagesPage");
   const couleur = `var(--color-${terroirs[cle].color})`;
 
   return (
     <>
       <Breadcrumb locale={locale} items={[{ label: tNav("terroirHub"), href: nav.terroirHub.href }, { label: t.nom }]} />
-      {/* Ordinateur : la photo de paysage en grand, sur toute la largeur, puis le texte. */}
-      {t.image && <Photo image={t.image} ratio="21/9" sizes="100vw" priority className="hidden max-h-[620px] w-full lg:block" />}
-      <section className="bg-creme-clair">
-        <div className="mx-auto grid max-w-7xl items-start gap-space-4 px-space-2 py-space-4 sm:px-space-4 lg:grid-cols-[1.25fr_1fr] lg:gap-[96px] lg:py-[72px]">
-          <div>
+      <section className="border-b border-filet bg-creme-clair">
+        <div className="mx-auto grid max-w-7xl items-center gap-space-4 px-space-2 py-space-4 sm:px-space-4 lg:grid-cols-2 lg:gap-space-5 lg:py-space-5">
+          <div className="lg:order-1">
             <p className="inline-flex items-center gap-1.5 text-sur-titre text-bronze">
               <span aria-hidden="true" className="h-2.5 w-2.5 rounded-rond" style={{ backgroundColor: couleur }} />
               {tNav("terroirHub")}
             </p>
-            <h1 className="mt-space-2 text-titre-post lg:text-[3.25rem] lg:leading-[1.08]">{t.nom}</h1>
+            <h1 className="mt-space-2 text-titre-post">{t.nom}</h1>
             {t.accroche && <p className="mt-space-3 text-accroche">{t.accroche}</p>}
             {t.intro && <p className="mt-space-2 max-w-xl text-[1.125rem] text-gris-chaud">{t.intro}</p>}
-          </div>
-          <div>
-            {/* Repères (surface, communes, cépage…) : à droite du texte sur ordinateur. */}
+            {/* Repères (surface, communes, cépage…) : dans le bloc du haut, plus en bandeau isolé. */}
             {t.reperes.length > 0 && (
-              <dl className="grid max-w-xl grid-cols-2 gap-x-space-3 gap-y-space-3 lg:mt-space-5">
+              <dl className="mt-space-3 grid max-w-xl grid-cols-2 gap-x-space-3 gap-y-space-2 border-t border-filet pt-space-2">
                 {t.reperes.map((r) => (
                   <div key={r.label}>
                     <dt className="text-sur-titre-petit text-gris-chaud">{r.label}</dt>
@@ -66,8 +60,7 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
               </dl>
             )}
           </div>
-          {/* Mobile : la photo sous le texte, comme avant. */}
-          <Photo image={t.image} ratio="4/3" sizes="100vw" compactMobile className="lg:hidden" />
+          <Photo image={t.image} ratio="4/3" sizes="(min-width: 1024px) 50vw, 100vw" priority compactMobile className="lg:order-2" />
         </div>
       </section>
 
@@ -76,13 +69,13 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
           <RichText value={t.contenu} locale={locale} className="max-w-3xl" />
           <div className="space-y-space-4 lg:pt-space-2">
             {t.anecdote && (
-              <aside aria-labelledby="le-saviez-vous" className="border-l-2 border-or pl-space-3">
+              <aside aria-labelledby="le-saviez-vous" className="rounded-carte border border-or bg-creme-clair p-space-3">
                 <h2 id="le-saviez-vous" className="text-sur-titre text-bronze">{tT("saviezVous")}</h2>
                 <p className="mt-space-1 text-[1.0625rem]">{t.anecdote}</p>
               </aside>
             )}
             {t.sols && (
-              <div>
+              <div className="surface-chaude rounded-carte p-space-3">
                 <h2 className="text-sur-titre text-bronze">{tT("sols")}</h2>
                 <p className="mt-space-1">{t.sols}</p>
               </div>
@@ -141,9 +134,9 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
 
       {t.secteurs.length > 0 && (
         <Section fond="chaude" titre={tT("secteurs")}>
-          <ul className="grid gap-space-4 md:grid-cols-2 lg:gap-[96px]">
+          <ul className="grid gap-space-3 md:grid-cols-2">
             {t.secteurs.map((s) => (
-              <li key={s.titre} className="border-t border-or/50 pt-space-3">
+              <li key={s.titre} className="rounded-carte border border-filet bg-blanc p-space-3 sm:p-space-4">
                 <h3 className="text-[1.375rem] font-bold leading-tight">{s.titre}</h3>
                 {s.texte?.length ? <RichText value={s.texte} locale={locale} className="mt-space-1 text-gris-chaud" /> : <p className="mt-space-1 text-gris-chaud">{s.texteSimple}</p>}
               </li>
@@ -154,12 +147,9 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
 
       {t.galerie.length > 0 && (
         <Section>
-          {/* Galerie : la première photo en grand, les suivantes plus petites. */}
-          <ul className="grid gap-space-2 sm:grid-cols-2 lg:grid-cols-3 lg:gap-space-3">
+          <ul className="grid gap-space-2 sm:grid-cols-2 lg:grid-cols-3">
             {t.galerie.map((g, i) => (
-              <li key={i} className={i === 0 ? "sm:col-span-2 lg:row-span-2" : ""}>
-                <Photo image={g} ratio="3/2" sizes={i === 0 ? "(min-width: 1024px) 66vw, 100vw" : "(min-width: 1024px) 33vw, 50vw"} className={i === 0 ? "lg:h-full" : ""} />
-              </li>
+              <li key={i}><Photo image={g} ratio="3/2" sizes="(min-width: 1024px) 33vw, 50vw" /></li>
             ))}
           </ul>
         </Section>
@@ -173,8 +163,7 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
         </div>
         <div className="mt-space-4 flex flex-col items-center justify-center gap-space-1 sm:flex-row">
           <ButtonLink href={nav.particuliers[0].href}>{tNav("tasting")}</ButtonLink>
-          {/* Sélection encore vide : pas de bouton vers une page sans vigneron (le bouton Dégustations est à côté). */}
-          {!vide && <ButtonLink href={nav.vignerons.href} variant="secondaire">{tNav("vignerons")}</ButtonLink>}
+          <ButtonLink href={nav.vignerons.href} variant="secondaire">{tNav("vignerons")}</ButtonLink>
           <ButtonLink href={nav.pro[0].href} variant="secondaire">{tT("offrePro")}</ButtonLink>
         </div>
       </Section>
