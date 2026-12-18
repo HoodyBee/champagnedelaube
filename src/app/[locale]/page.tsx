@@ -142,7 +142,11 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
         {/* Fond : illustration originale (coteaux et rangs de vignes au trait doré, dans l'esprit des lignes
             de relief de la carte), très légère. Fichier : public/illustrations/coteaux-vignes.svg,
             dessiné par scripts/illustration-coteaux.py. */}
-        <div aria-hidden="true" className="absolute inset-0 bg-[url('/illustrations/coteaux-vignes.svg')] bg-cover bg-bottom bg-no-repeat" />
+        {/* Très pâle et seulement en bas du bloc (fondu vers le haut) : aucun trait derrière le texte. */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 h-[55%] bg-[url('/illustrations/coteaux-vignes.svg')] bg-cover bg-bottom bg-no-repeat opacity-40 [mask-image:linear-gradient(to_top,#000_0%,#000_25%,transparent_80%)] lg:h-[45%]"
+        />
         <div className="relative mx-auto grid max-w-7xl items-center gap-space-4 px-space-2 pb-space-3 pt-space-4 sm:px-space-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-space-5 lg:pt-space-5">
           <div>
             {a.hero.surTitre && <p className="mb-space-2 text-sur-titre text-bronze">{a.hero.surTitre}</p>}
