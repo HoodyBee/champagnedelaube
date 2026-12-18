@@ -23,9 +23,6 @@ import { dateDuJourParis, getCalendrierVue } from "@/lib/calendrier-serveur";
 import { CATEGORIES_CALENDRIER, getAccueil, getArticles, getCuvees, getSlugArticleMarronnier, getTerroir } from "@/sanity/content";
 import { getReglages } from "@/sanity/queries";
 
-/** Ouverture de l'accueil : « A » (photo de vignes adoucie derrière) ou « B » (crème uni, ronds plus grands). */
-const VARIANTE_OUVERTURE: "A" | "B" = "B";
-
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
   const { locale } = (await params) as { locale: Locale };
   const t = await getTranslations({ locale, namespace: "home" });
@@ -71,7 +68,6 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
   // Liste des terroirs de la section vidéo : petite photo ronde (celle de la page du terroir), nom,
   // phrase courte et flèche ; le tout cliquable. Texte crème et or sur le fond sombre.
   // Les 4 terroirs sous la carte : photo ronde (celle de la page du terroir), nom, phrase courte et flèche.
-  const tailleRond = VARIANTE_OUVERTURE === "B" ? "h-16 w-16" : "h-12 w-12";
   const listeTerroirs = (
     <>
       <ul className="grid gap-x-space-4 border-t border-filet pt-space-2 sm:grid-cols-2 lg:grid-cols-4 lg:pt-space-3">
@@ -80,7 +76,7 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
           return (
             <li key={p.key}>
               <Link href={p.href} className="group flex items-center gap-space-2 py-space-1">
-                <span className={`relative ${tailleRond} shrink-0 overflow-hidden rounded-rond ring-2 ring-offset-2 ring-offset-creme-clair`} style={{ ["--tw-ring-color" as string]: `var(--color-${terroirs[p.key].color})` }}>
+                <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-rond ring-2 ring-offset-2 ring-offset-creme-clair" style={{ ["--tw-ring-color" as string]: `var(--color-${terroirs[p.key].color})` }}>
                   {img ? (
                     <Image src={img.src} alt="" fill sizes="64px" className="object-cover" style={img.position ? { objectPosition: img.position } : undefined} />
                   ) : null}
@@ -143,8 +139,8 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
           L'image fixe de la carte s'affiche tout de suite ; la vidéo démarre après le chargement de la page.
           Titre et texte : Studio (Accueil > Ouverture) ; sinon les textes par défaut. */}
       <section aria-labelledby="accueil-titre" className="relative overflow-hidden bg-creme-clair">
-        {VARIANTE_OUVERTURE === "A" && a.hero.image && (
-          // Variante A : photo de vignes derrière tout le haut de page, adoucie par un voile crème.
+        {a.hero.image && (
+          // Photo de vignes (Studio : Accueil > Ouverture > image) derrière tout le haut de page, adoucie par un voile crème.
           <div aria-hidden="true" className="absolute inset-0">
             <Image src={a.hero.image.src} alt="" fill sizes="100vw" className="object-cover" style={a.hero.image.position ? { objectPosition: a.hero.image.position } : undefined} />
             <div className="absolute inset-0 bg-creme-clair/[0.86]" />
