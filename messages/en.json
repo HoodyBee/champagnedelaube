@@ -93,7 +93,7 @@
     }
   },
   "home": {
-    "heroTitre": "The champagnes of the Aube, revealed by the people who make them.",
+    "heroTitre": "The Aube, champagne's other great terroir",
     "pro": {
       "surTitre": "Restaurants · Wine shops · Hotels",
       "titre": "Professionals",
@@ -132,7 +132,7 @@
     },
     "metaTitle": "Winemaker champagnes from the Côte des Bar | Champagne de l'Aube",
     "metaDescription": "A selection of independent winemakers from the Côte des Bar, Les Riceys, Montgueux and Villenauxe-la-Grande, with a single point of contact in Troyes.",
-    "heroIntro": "Private tastings in Troyes or at your home, and a selection of champagnes from independent winemakers: I introduce you to the Aube's cuvées of character, and the people who make them.",
+    "heroIntro": "From the medieval lanes of Troyes to the hill of Montgueux and the steep slopes of the Côte des Bar, the Aube cultivates a generous art of living. An epicurean at heart, I was moved by the story and the work of its independent winemakers, and fell for their champagnes of character. I introduce you to them at tastings in Troyes or at your home.",
     "heroCtaTerroir": "Discover the terroir",
     "entreesTitre": "Who is it for?",
     "terroirSurTitre": "The terroir",
@@ -207,7 +207,8 @@
     "videoVoir": "{nom}: discover this terroir",
     "videoAlt": "Map of the Aube seen from above: the four champagne terroirs, Villenauxe-la-Grande in the north-west, Montgueux near Troyes, the Côte des Bar in the south-east and Les Riceys in the south. Google Earth imagery.",
     "videoTroyes": "Troyes, capital of the Aube",
-    "heroCtaDemarche": "Our approach"
+    "heroCtaDemarche": "Our approach",
+    "heroSignature": "— Julien"
   },
   "pro": {
     "arguments": {
@@ -417,7 +418,7 @@
     },
     "vigneron": "Are you a winemaker? Tell us about your estate",
     "metaTitle": "Contact us in Troyes: winemakers, trade and private clients",
-    "notreDemarcheLien": "About me: my story"
+    "notreDemarcheLien": "Our approach"
   },
   "newsletter": {
     "bar": {
@@ -717,7 +718,7 @@
     "partenariatTexte": "You run a venue (bar, restaurant, wine shop, hotel) and would like to partner with us? Don't hesitate to get in touch: we'll gladly talk it over a glass… of champagne, of course.",
     "partenariatCta": "Suggest a partnership",
     "presentation2": "No lectures and no jargon here: we taste, we chat, we laugh, and everyone leaves knowing what they like. Curious newcomer, champagne lover or seasoned connoisseur: there is something for everyone, and enthusiasts will find plenty to talk about. And once the tasting is over, if a cuvée wins you over, it is the perfect moment to order your bottles directly from the winemaker, with no pressure and no obligation to buy.",
-    "notreDemarcheLien": "About me: my story"
+    "notreDemarcheLien": "Our approach"
   },
   "evenementsPage": {
     "metaTitle": "Wedding champagne in Troyes and the Aube: our advice",
@@ -1023,7 +1024,6 @@
     "selectionTexte": "The growers' champagnes we have chosen, terroir by terroir.",
     "selectionBouton": "See our selection",
     "tastingBouton": "Discover it at one of our tastings",
-    "sourcesNote": "Every fact on this page is cross-checked against at least two sources. Figures that differ between sources are not given.",
     "illustration": "Illustrative photo",
     "intro": "Champagne is made from eight grapes permitted by the appellation: three major ones, pinot noir, chardonnay and meunier, and five rarer ones. In the Aube, pinot noir is the main grape in the [Côte des Bar](/la-cote-des-bar), while chardonnay dominates in [Montgueux](/montgueux) and [Villenauxe-la-Grande](/villenauxe-la-grande). To taste them, join one of [our tastings](/tasting-troyes) or discover [our selection](/vignerons).",
     "gouterTitre": "Want to discover it?",
