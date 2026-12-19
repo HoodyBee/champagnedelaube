@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { selectionVide } from "@/lib/selection";
 import { DansLeMag } from "@/components/mag/DansLeMag";
 import { Link } from "@/i18n/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -31,6 +32,7 @@ export default async function TerroirAubePage({ params }: PageProps<"/[locale]/l
   const p = await getTerroirAube(locale);
   const t = await getTranslations("terroirPage");
   const tNav = await getTranslations("nav");
+  const vide = await selectionVide();
   const tC = await getTranslations("cepagesPage");
   const tPro = await getTranslations("terroirPage");
 
@@ -90,7 +92,8 @@ export default async function TerroirAubePage({ params }: PageProps<"/[locale]/l
       <Section fond="chaude">
         <div className="flex flex-col items-center justify-center gap-space-1 sm:flex-row">
           <ButtonLink href={nav.particuliers[0].href}>{tNav("tasting")}</ButtonLink>
-          <ButtonLink href={nav.vignerons.href} variant="secondaire">{tNav("vignerons")}</ButtonLink>
+          {/* Sélection encore vide : pas de bouton vers une page sans vigneron (le bouton Dégustations est à côté). */}
+          {!vide && <ButtonLink href={nav.vignerons.href} variant="secondaire">{tNav("vignerons")}</ButtonLink>}
           <ButtonLink href={nav.pro[0].href} variant="secondaire">{tPro("offrePro")}</ButtonLink>
         </div>
       </Section>

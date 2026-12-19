@@ -41,7 +41,7 @@ export const structure: StructureResolver = (S) =>
       pageFixe(S, "mariage", "Vos Grands Événements"),
       S.documentTypeListItem("evenement").title("Mes événements (calendrier)"),
       S.divider(),
-      dossier(S, "le-mag", "Le Mag du Champagne", [
+      dossier(S, "le-mag", "Conseils & découvertes (le Mag)", [
         S.documentTypeListItem("article").title("Articles"),
         S.documentTypeListItem("journeeCalendrier").title("Marronnier : journées du calendrier"),
         S.documentTypeListItem("rubrique").title("Rubriques (pour en ajouter ou les renommer)"),

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { LineIconName } from "@/lib/line-icons";
 import { LineIcon } from "./LineIcon";
+import { Paragraphes } from "./Paragraphes";
 
 type Props = {
   id?: string;
@@ -37,7 +38,11 @@ export function Section({ id, surTitre, titre, intro, fond = "blanc", align = "c
                 {titre}
               </h2>
             )}
-            {intro && <p className="mt-space-2 text-[1.0625rem] text-gris-chaud">{intro}</p>}
+            {intro && (
+              <div className="mt-space-2">
+                <Paragraphes texte={intro} className="text-[1.0625rem] text-gris-chaud" />
+              </div>
+            )}
           </header>
         )}
         {children}

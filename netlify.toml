@@ -50,3 +50,510 @@
   to = "https://champagnedelaube.fr/:splat"
   status = 301
   force = true
+
+# ---------------------------------------------------------------------------
+# Adresses visées par les robots (WordPress, fichiers secrets, outils d'administration).
+# Elles n'existent pas sur ce site : Netlify répond directement une petite page 404 statique
+# (public/404-statique.html), SANS lancer le serveur Next.js (aucune fonction, pas de crédit consommé).
+# « force = true » : la règle s'applique avant tout le reste. Les redirections 301 des anciennes
+# vraies pages WordPress (src/redirections.ts) ne sont pas concernées.
+# Note : Netlify ne sait pas viser « toutes les adresses en .php » ; les plus courantes sont listées.
+# ---------------------------------------------------------------------------
+
+[[redirects]]
+  from = "/wp-admin"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-content/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-includes/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-json"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-json/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-login.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/xmlrpc.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-config.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-config.php.bak"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-config.php~"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-config.bak"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-cron.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-signup.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-trackback.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-links-opml.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-load.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-settings.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-mail.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-activate.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-comments-post.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp-blog-header.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/index.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/index.php/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/install.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/admin.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/config.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/info.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/phpinfo.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/test.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/shell.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wso.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/alfa.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/upload.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/radio.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/about.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/content.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wordpress"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wordpress/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/wp/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/blog/wp-admin/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/blog/wp-login.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/blog/xmlrpc.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/blog/wp-includes/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.env"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.env.*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.git"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.git/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.gitignore"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.svn/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.hg/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.DS_Store"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.htaccess"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.htpasswd"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.aws/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.ssh/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.vscode/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.idea/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.docker/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.npmrc"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/.bash_history"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package.json"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/package-lock.json"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/composer.json"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/composer.lock"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/yarn.lock"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/docker-compose.yml"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/Dockerfile"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/server-status"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/phpmyadmin"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/phpmyadmin/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/pma/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/myadmin/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/cgi-bin/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/vendor/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/wp-login.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/xmlrpc.php"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/wp-admin/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/wp-includes/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/wp-content/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/.env"
+  to = "/404-statique.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/:dossier/.git/*"
+  to = "/404-statique.html"
+  status = 404
+  force = true

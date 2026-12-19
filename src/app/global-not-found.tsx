@@ -35,7 +35,7 @@ export default function GlobalNotFound() {
             </a>
             <a href="/le-terroir-de-laube/" className={lien}>Les terroirs de l&apos;Aube</a>
             <a href="/tasting-troyes/" className={lien}>Dégustations privées</a>
-            <a href="/le-mag/" className={lien}>Le Mag du Champagne</a>
+            <a href="/le-mag/" className={lien}>Conseils &amp; découvertes</a>
           </nav>
           <p lang="en" className="mt-space-4 text-gris-chaud">
             This page could not be found. <a href="/en/" className="underline underline-offset-4 hover:text-anthracite">Go to the English home page</a>.

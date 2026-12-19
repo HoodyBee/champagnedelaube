@@ -17,6 +17,7 @@ export function Photo({
   placeholder = "vitrail",
   placeholderText,
   className = "",
+  quality,
 }: {
   image?: Img | null;
   ratio?: "4/5" | "4/3" | "3/2" | "16/9" | "1/1";
@@ -31,6 +32,8 @@ export function Photo({
   placeholderText?: string;
   /** Image d'ouverture : sur mobile et tablette, bandeau bas (16:9, un tiers de l'écran au plus) pour laisser lire le titre. */
   compactMobile?: boolean;
+  /** Qualité de compression (80 par défaut) ; 85 pour les grandes photos (voir next.config.ts, images.qualities). */
+  quality?: 80 | 85;
 }) {
   const cadre = (
     <div
@@ -44,6 +47,7 @@ export function Photo({
           fill
           sizes={sizes}
           priority={priority}
+          quality={quality}
           placeholder={image.blurDataURL ? "blur" : "empty"}
           blurDataURL={image.blurDataURL}
           className="object-cover"

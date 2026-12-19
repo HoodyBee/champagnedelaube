@@ -12,10 +12,11 @@
     text-rendering: optimizeLegibility;
   }
 
-  /* Texte courant : Vollkorn Medium 16 px, interligne 1,55 (style "corps"). */
+  /* Texte courant : Vollkorn Medium 17 px (16 px avant décembre 2026, agrandi pour la lisibilité),
+     interligne 1,55 (style "corps"). */
   body {
     font-family: var(--font-serif);
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.55;
     font-weight: 500;
   }

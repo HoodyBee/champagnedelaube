@@ -24,7 +24,7 @@
     "entreprises": "Companies",
     "particuliers": "Private clients",
     "mariage": "Your Special Occasions",
-    "mag": "The Champagne Mag",
+    "mag": "Tips & Discoveries",
     "menu": "Menu",
     "proEntreprises": "Trade & Business",
     "terroirHubLink": "The Aube terroirs",
@@ -93,7 +93,7 @@
     }
   },
   "home": {
-    "heroTitre": "The champagnes of the Aube, revealed by the people who make them.",
+    "heroTitre": "The Aube, champagne's other great terroir",
     "pro": {
       "surTitre": "Restaurants · Wine shops · Hotels",
       "titre": "Professionals",
@@ -127,12 +127,12 @@
       },
       "degustation": {
         "valeur": "6 to 13",
-        "label": "guests per tasting, for 1.5 hours"
+        "label": "guests per tasting, for about 1.5 hours on average"
       }
     },
     "metaTitle": "Winemaker champagnes from the Côte des Bar | Champagne de l'Aube",
     "metaDescription": "A selection of independent winemakers from the Côte des Bar, Les Riceys, Montgueux and Villenauxe-la-Grande, with a single point of contact in Troyes.",
-    "heroIntro": "Private tastings in Troyes or at your home, and a selection of champagnes from independent winemakers: I introduce you to the Aube's cuvées of character, and the people who make them.",
+    "heroIntro": "From the medieval lanes of Troyes to the steep slopes of the Côte des Bar, by way of the hill of Montgueux, the Aube is a land that leaves no one indifferent.\n\nSome fifteen years ago, I fell under the spell of this region and chose to stay. Its heritage, its food, its way of life, and also the history and work of its independent winemakers made me want to go further.\n\nMeeting after meeting, I discovered passionate women and men, unique stories and champagnes that deserve to be known.\n\nIt is this richness that I want to share with you: lands to explore, winemakers to meet and champagnes of character to discover.\n\nWelcome to Champagne de l'Aube.",
     "heroCtaTerroir": "Discover the terroir",
     "entreesTitre": "Who is it for?",
     "terroirSurTitre": "The terroir",
@@ -172,8 +172,8 @@
     },
     "pepitesSurTitre": "Our current selection",
     "pepitesTitre": "Receive our selection",
-    "pepitesIntro": "Tell us what you like: we will email you a selection of growers' champagnes from the Aube, chosen for you.",
-    "portraitsSurTitre": "The Champagne Mag",
+    "pepitesIntro": "Do you love champagnes of character, discoveries and the stories of winemakers?\n\nTell us what you are looking for. We will suggest a selection of cuvées from independent estates in the Aube, with a little information to help you get to know them.\n\nWe then put you directly in touch with the estates concerned, so you can discover their cuvées and, if you wish, order from them.\n\nOur role: to guide your discoveries and introduce you to winemakers who are well worth the detour.",
+    "portraitsSurTitre": "Tips & Discoveries",
     "portraitsTitre": "Encounters and winemaker portraits",
     "portraitsIntro": "The people who make Aube champagne, in their vines and their cellars.",
     "degustTitre": "Private tastings",
@@ -183,18 +183,18 @@
     "degustCta": "Arrange a private tasting",
     "degustCtaSecondaire": "Find out more",
     "proSurTitre": "Trade & Business",
-    "proTitre": "Your contact with the winemakers of the Aube",
-    "proIntro": "We represent independent estates to trade professionals and companies: we introduce them, advise you and develop their presence, with a single point of contact.",
+    "proTitre": "The right winemakers, without juggling contacts.",
+    "proIntro": "Restaurants, wine shops, hotels, companies: finding new estates, discovering their cuvées and talking to several winemakers takes time. That is exactly where we come in.\n\nWe help you discover independent estates in the Aube, identify the cuvées that suit your needs and make your exchanges with winemakers easier.\n\nFinding new estates, selecting cuvées, presenting producers, putting you in touch and following up: we simplify your search and save you precious time.\n\nOne contact to discover several estates, direct contact with winemakers and easier exchanges. The estates remain your direct contacts for orders, invoicing and delivery.",
     "proCarteTitre": "Restaurants, wine shops, hotels",
     "proCarteTexte": "Bars, caterers and delicatessens too: a list of grower champagnes at trade prices, and a tasting with your team.",
     "proCarteCta": "Discover the trade offer",
     "entCarteTitre": "Companies & works councils",
     "entCarteTexte": "Gift boxes put together with Aube winemakers, and tastings for your teams and clients.",
     "entCarteCta": "Discover the business offer",
-    "magSurTitre": "The Champagne Mag",
+    "magSurTitre": "Tips & Discoveries",
     "magTitre": "Stories of winemakers, terroirs and pairings",
     "magIntro": "Portraits, grape varieties, food pairings, discoveries: Aube champagne told by the people who make it.",
-    "magCta": "Read The Champagne Mag",
+    "magCta": "All our tips & discoveries",
     "finalTitre": "A question, a project?",
     "finalTexte": "A tasting, a wine list, gift boxes for your teams: write to us and we will get back to you very soon.",
     "finalCta": "Write to us",
@@ -202,12 +202,14 @@
     "instagram": "Follow us on Instagram",
     "videoTitre": "Our terroirs at a glance",
     "videoPhrase": "Four terroirs, from Villenauxe-la-Grande in the north-west to the Côte des Bar and Les Riceys in the south: pick the one you'd like to discover.",
-    "videoConsigne": "Click a terroir (or Troyes) to discover it.",
+    "videoConsigne": "Click a terroir to discover it.",
     "videoRevoir": "Replay",
     "videoVoir": "{nom}: discover this terroir",
     "videoAlt": "Map of the Aube seen from above: the four champagne terroirs, Villenauxe-la-Grande in the north-west, Montgueux near Troyes, the Côte des Bar in the south-east and Les Riceys in the south. Google Earth imagery.",
     "videoTroyes": "Troyes, capital of the Aube",
-    "heroCtaDemarche": "Our approach"
+    "heroCtaDemarche": "Our approach",
+    "heroSignature": "— Julien",
+    "proVigneronsAppel": "Are you a winemaker in the Aube?"
   },
   "pro": {
     "arguments": {
@@ -298,7 +300,7 @@
       "lieu": {
         "domicile": "At home",
         "privatise": "Private venue",
-        "partenaire": "At a partner's venue",
+        "partenaire": "At the estate, with a winegrower",
         "troyes": "In Troyes",
         "aDefinir": "To be decided together"
       }
@@ -417,7 +419,7 @@
     },
     "vigneron": "Are you a winemaker? Tell us about your estate",
     "metaTitle": "Contact us in Troyes: winemakers, trade and private clients",
-    "notreDemarcheLien": "About me: my story"
+    "notreDemarcheLien": "Our approach"
   },
   "newsletter": {
     "bar": {
@@ -529,8 +531,8 @@
   "proPage": {
     "metaTitle": "Champagne for restaurants, wine shops and hotels | Champagne de l'Aube",
     "metaDescription": "Champagnes from independent winemakers of the Côte des Bar and the Aube for your list: direct estate prices, a single point of contact, tastings at your venue.",
-    "h1": "Growers' champagnes from the Aube for your wine list",
-    "intro": "No time to travel to Champagne to hunt down and sort through cuvées? That is our job. We represent independent winemakers from the Aube and make the selection for you: champagnes with character, chosen to suit the identity of your venue (bistro, fine-dining restaurant, wine shop, hotel or palace), your values (organic, biodynamic…) and your budget, from an aperitif champagne to an exceptional cuvée.",
+    "h1": "Aube growers' champagnes for your wine list",
+    "intro": "Short on time to tour the vineyards, meet the estates and discover new cuvées? That is exactly where we can help.\n\nWe go out to meet independent winemakers in the Aube and select estates and cuvées for their identity, their craft and what makes them unique.\n\nBistro, fine-dining restaurant, wine shop, hotel or luxury venue: together we look for champagnes that match your establishment's identity, your expectations, your values (luxury, organic, biodynamic, environmental practices…) and your budget.\n\nIn practice, we save you time: presenting the estates, discovering the cuvées, advice for your list, organising tastings with your team and putting you directly in touch with the winemakers.\n\nYou have a dedicated contact to discover several estates, compare offers and make your exchanges with producers easier.",
     "ctaGrille": "Receive our selection and trade prices",
     "ctaDegustation": "Arrange a tasting",
     "profilsTitre": "For which businesses?",
@@ -571,21 +573,19 @@
     "etablissementCta": "Suggest a partnership",
     "contactTitre": "A question? Write to us",
     "contactIntro": "A wine list to build, a sample, a meeting: tell us what you need and we will get back to you quickly.",
-    "intro2": "In practice: we introduce you to the estates, advise you on your wine list, organise a tasting with your team, and you keep a single point of contact, with trade prices.",
-    "intro3": "A grower's champagne on your list is a story to tell your guests, and a real difference."
+    "appel": "Give the independent winemakers of the Aube a place in your selection."
   },
   "vigneronsPage": {
     "metaTitle": "Our current selection: grower champagnes from the Aube",
     "metaDescription": "The independent winemakers in our selection, from the Côte des Bar to Villenauxe-la-Grande: their villages, grape varieties, methods and cuvées.",
     "surTitre": "Cuvées, discoveries and favourites",
     "h1": "Our current selection",
-    "intro": "A living selection that grows with every encounter: independent Aube estates, their cuvées and the people who make them.",
+    "intro": "Independent estates, cuvées of character and, above all, women and men with a story to tell.\n\nOur selection grows through meetings, discoveries and research. It changes with the seasons, with new releases and with the pleasant surprises the Aube vineyard has in store.\n\nEach estate is chosen for its identity, its craft and what makes it unique.",
     "filtres": "Filter the estates",
     "tous": "All",
     "aucun": "No estate matches this filter at the moment.",
     "count": "{count, plural, one {# estate} other {# estates}}",
     "domainesTitre": "The estates in the selection",
-    "bientot": "Our selection grows with every meeting and every targeted search.",
     "demarcheLien": "How I work with the winemakers"
   },
   "vigneronPage": {
@@ -675,7 +675,7 @@
     "carte": "See on the map",
     "privesTitre": "A wedding, a christening, a group order?",
     "privesTexte": "We advise you on grower champagnes for your special occasions, at direct winemaker prices.",
-    "accroche": "Champagne is something to discover, share and talk about.",
+    "accroche": "Champagnes to discover, stories to hear.",
     "texte": "During a private tasting, discover the champagnes of independent Aube winemakers, their terroirs and the people who make them. With friends, with family or for a special occasion, we design a tailor-made moment with you. In Troyes, elsewhere in the Aube or wherever you like: the Côte des Bar comes to you.",
     "signature": "The Côte des Bar comes to you.",
     "ctaOrganiser": "Arrange a private tasting",
@@ -694,7 +694,7 @@
     "lieux": {
       "domicile": "At your home",
       "privatise": "In a private venue",
-      "partenaire": "At a partner's venue",
+      "partenaire": "At the estate, with a winegrower",
       "troyes": "In Troyes"
     },
     "touristesTitre": "Visiting Troyes?",
@@ -703,11 +703,7 @@
     "formTexte": "The occasion, the place, the number of guests, a date: a few words are enough. We will get back to you very soon with a proposal.",
     "evenementsTitre": "A wedding, a christening, a group order?",
     "touristesLien": "Things to do in Troyes around champagne",
-    "presentation": "At Champagne de l'Aube, we introduce you to champagnes from independent Aube winemakers, their terroirs and the people who make them. With friends, with family, for a birthday or a business get-together, I put together a tailor-made moment with you, in Troyes, elsewhere in the Aube or at your place.",
-    "passageTitre": "Passing through Troyes?",
-    "passageTexte1": "No time to head down to the Côte des Bar? Or too many villages, too many estates, and no idea which one to pick? Here's the thing: the Côte des Bar comes to you. I'll introduce you to the winemakers' cuvées and their stories, without you having to move, and sometimes even with the winemakers in person.",
-    "passageTexte2": "Didn't know they made champagne around here? Nobody will hold it against you… as long as you don't leave without discovering our little gems, which I've carefully chosen for you.",
-    "passageCta": "Plan my tasting",
+    "presentation": "Behind every bottle there is far more than a label: a village, a terroir, a story and, above all, women and men who have chosen to make champagne their own way.\n\nIt is this richness and diversity that I want to share with you, through tastings devoted to the independent winemakers of the Aube, their estates, their ways of working and what makes their cuvées special.\n\nWhether you are passing through Troyes, on holiday or on a business trip, each tasting is a chance to explore the many expressions of the Aube vineyard.\n\nIn Troyes, elsewhere in the Aube or at your home, we can also offer food and champagne pairings, to discover how local produce and the selected cuvées go together.\n\nNo need to be a wine expert or to know champagne inside out. No lectures and no complicated jargon here. The idea is simply to take the time to discover, compare and see champagne differently, through the people who make it.\n\nIf a cuvée catches your eye, I can point you directly to the estate concerned for more information and, if you wish, put you in touch with the winemaker for a possible order.",
     "proSurTitre": "Bars · Restaurants · Companies · Event organisers",
     "proTitre": "Planning an event?",
     "proTexte1": "You run a bar, a restaurant, a company or events, and you're looking for an activity with real flavour? We offer hosted tastings, champagne evenings and meetings with the winemakers in our selection, for your customers, your teams or your guests.",
@@ -716,8 +712,11 @@
     "partenariatTitre": "Shall we work together?",
     "partenariatTexte": "You run a venue (bar, restaurant, wine shop, hotel) and would like to partner with us? Don't hesitate to get in touch: we'll gladly talk it over a glass… of champagne, of course.",
     "partenariatCta": "Suggest a partnership",
-    "presentation2": "No lectures and no jargon here: we taste, we chat, we laugh, and everyone leaves knowing what they like. Curious newcomer, champagne lover or seasoned connoisseur: there is something for everyone, and enthusiasts will find plenty to talk about. And once the tasting is over, if a cuvée wins you over, it is the perfect moment to order your bottles directly from the winemaker, with no pressure and no obligation to buy.",
-    "notreDemarcheLien": "About me: my story"
+    "notreDemarcheLien": "Our approach",
+    "autonomieTitre": "Fancy exploring the estates on your own?",
+    "autonomieTexte": "Would you like to make the most of your stay in the Aube to visit winemakers, discover their cellars and explore the wine villages? I can also recommend a few good addresses and help you plan your visits independently.\n\nFeel free to get in touch to talk about what you would like and prepare your discovery of the Aube vineyard.",
+    "autonomieSignature": "Discovering the terroirs and craft of the Aube's winemakers.",
+    "autonomieCta": "Contact me"
   },
   "evenementsPage": {
     "metaTitle": "Wedding champagne in Troyes and the Aube: our advice",
@@ -765,10 +764,10 @@
     "formTexte": "Tell us about your project: we will get back to you very soon with suggestions."
   },
   "mag": {
-    "metaTitle": "The Champagne Mag: Aube winemakers, terroirs and pairings | Champagne de l'Aube",
+    "metaTitle": "Tips & Discoveries: Aube winemakers, terroirs and pairings",
     "metaDescription": "All about champagne, food and champagne pairings, and portraits of winemakers from the Côte des Bar, Les Riceys, Montgueux and Villenauxe-la-Grande.",
     "surTitre": "Portraits, terroirs, pairings",
-    "h1": "The Champagne Mag",
+    "h1": "Tips & Discoveries",
     "intro": "Winemakers, villages, grape varieties and pairings: the stories we bring back from the field, from Montgueux to Les Riceys.",
     "filtres": "Filter by section",
     "tous": "All",
@@ -777,10 +776,10 @@
     "vide": "The first articles are coming very soon.",
     "lire": "Read the article",
     "voirRubrique": "The whole section",
-    "retour": "All Le Mag articles",
+    "retour": "All our tips & discoveries",
     "vignerons": "The winemakers in this article",
     "lies": "Related articles",
-    "vigneronMag": "Featured in Le Mag",
+    "vigneronMag": "Featured in Tips & Discoveries",
     "rubriques": {
       "actualites": "News",
       "accords": "Food & champagne pairing",
@@ -789,7 +788,7 @@
       "autresHorizons": "Further afield",
       "champagneArt": "Champagne & art"
     },
-    "autresRubriques": "Other sections of the Mag",
+    "autresRubriques": "Other sections",
     "rubriquesIntro": {
       "actualites": "Vineyard events, the wine and food calendar, news from our winemakers.",
       "accords": "Recipes and food & champagne pairings, from starter to dessert, with cuvées from Aube winemakers.",
@@ -801,7 +800,7 @@
     "tousLesArticles": "All articles",
     "dansLeMag": "Further reading",
     "plusLoin": "Keep exploring",
-    "rubriquesNav": "Sections of the Mag",
+    "rubriquesNav": "Sections",
     "tousArticlesRubrique": "All « {rubrique} » articles",
     "lienDegustations": "Our private tastings of winemakers' champagnes, in Troyes or at your home",
     "lienSelection": "Our current selection: the Aube winemakers we follow",
@@ -816,8 +815,8 @@
     },
     "rubriquesMeta": {
       "actualites": {
-        "title": "News from the Champagne Mag: winemakers and events",
-        "description": "News from the Champagne Mag: vineyard events, the calendar of wine and food days, and the latest news from our independent winemakers in the Aube."
+        "title": "News: winemakers, events and calendar",
+        "description": "News from Tips & Discoveries: vineyard events, the calendar of wine and food days, and the latest news from our independent winemakers in the Aube."
       }
     },
     "encartMarketing": {
@@ -828,10 +827,10 @@
     "etiquette": "Theme",
     "etiquettesArticle": "Article themes",
     "tousArticlesEtiquette": "All “{etiquette}” articles",
-    "etiquettesNav": "Mag themes",
+    "etiquettesNav": "Themes",
     "themesMeta": {
       "champagne-art": {
-        "title": "Champagne & art: music, film and culture | The Mag",
+        "title": "Champagne & art: music, film and culture",
         "description": "Champagne in music, film, art and culture: when the bubbles take the stage, the screen or the museum. All our articles on champagne and the arts, in one place."
       }
     }
@@ -994,7 +993,7 @@
     "pdfTexte": "The full calendar, to print or share with your team. Enter your e-mail: we send it to you and the download starts straight away.",
     "pdfBouton": "Get the PDF",
     "pdfTelecharger": "Download the calendar (PDF)",
-    "pdfSurTitre": "The Champagne Mag · Champagne de l'Aube",
+    "pdfSurTitre": "Tips & Discoveries · Champagne de l'Aube",
     "pdfDocTitre": "The {annee} wine and food calendar",
     "pdfIntro": "Grape, food and spirits days, major events and our own events: the editorial calendar to plan your posts and events. Dates checked; « to be confirmed » when the organiser has not announced them yet."
   },
@@ -1023,7 +1022,6 @@
     "selectionTexte": "The growers' champagnes we have chosen, terroir by terroir.",
     "selectionBouton": "See our selection",
     "tastingBouton": "Discover it at one of our tastings",
-    "sourcesNote": "Every fact on this page is cross-checked against at least two sources. Figures that differ between sources are not given.",
     "illustration": "Illustrative photo",
     "intro": "Champagne is made from eight grapes permitted by the appellation: three major ones, pinot noir, chardonnay and meunier, and five rarer ones. In the Aube, pinot noir is the main grape in the [Côte des Bar](/la-cote-des-bar), while chardonnay dominates in [Montgueux](/montgueux) and [Villenauxe-la-Grande](/villenauxe-la-grande). To taste them, join one of [our tastings](/tasting-troyes) or discover [our selection](/vignerons).",
     "gouterTitre": "Want to discover it?",
@@ -1071,7 +1069,7 @@
     "fil": "Troyes, capital of the Aube",
     "surTitre": "Troyes · Aube",
     "titre": "Troyes, capital of the Aube",
-    "intro": "Capital of the Aube and former capital of the Counts of Champagne, Troyes is the ideal starting point for the vineyards: the hill of Montgueux is about ten kilometres away, the Côte des Bar around half an hour. This is where we hold our private tastings of growers' champagnes from the Aube, hoping you will come to love our city as much as our wines.",
+    "intro": "Some fifteen years ago, I discovered Troyes. I fell under the spell of this city and chose to stay.\n\nCapital of the Aube and former capital of the Counts of Champagne, Troyes holds a special place in our history. While the city is not a vineyard as such, it is an ideal starting point for discovering the Champagne terroirs of the Aube.\n\nJust a few kilometres away lie the hill of Montgueux and its chardonnay slopes. A little further south-east, the Côte des Bar, with its wine villages, its landscapes and its winemakers of character.\n\nIt is also from Troyes that we can introduce you to these lands, their champagnes, and the women and men who bring them to life.",
     "cta": "Arrange a private tasting",
     "histoireTitre": "Troyes, historic capital of Champagne",
     "histoire1": "In the Middle Ages, Troyes was the capital of the Counts of Champagne. The city prospered thanks to the Champagne fairs: six great fairs punctuated the year in the region, two in Provins, one in Lagny, one in Bar-sur-Aube and two in Troyes, the “hot fair” in summer and the “cold fair” in autumn. Merchants and money-changers came from all over Europe.",
@@ -1095,8 +1093,6 @@
     "trajetsColTrajet": "From Troyes",
     "vignobleTexte": "In Montgueux, the chalk hill is planted mostly with chardonnay. Further south, the Côte des Bar is the kingdom of pinot noir, and Les Riceys produces three appellations: champagne, coteaux champenois and rosé des Riceys.",
     "venirTitre": "Passing through Troyes? Champagne comes to you",
-    "venirTexte1": "No time to drive out to the vineyards? We bring the growers' champagnes of the Aube to you in Troyes, at your home or at a venue of your choice, with the stories of their villages and of the people who make them.",
-    "venirTexte2": "With friends, family, for a special occasion or during a stay: tell us what you would enjoy, and we will put the tasting together with you.",
     "gastroTitre": "Troyes food and craftsmanship",
     "gastro1": "In Troyes, good food is taken seriously. Its most famous speciality, the andouillette de Troyes, is the pride of the city's charcutiers; try it baked with Chaource cheese. Chaource itself is a PDO cheese with a soft, bloomy rind, made south of Troyes, in the Aube and the neighbouring Yonne. A real treat.",
     "gastro2": "The Aube has more delights in store: cider from the Pays d'Othe, the Aube's orchard country, beers from the department's small craft breweries, now in full revival, and, in town, excellent chocolate makers, including a Meilleur Ouvrier de France, alongside many artisan food producers. Enough to fill a basket that is 100% Aube.",
@@ -1106,7 +1102,7 @@
       "montgueux": "Montgueux, chardonnay on the doorstep of Troyes",
       "cdb": "The Côte des Bar, pinot noir country",
       "cepages": "The grapes of the Champagne appellation",
-      "mag": "Le Mag du Champagne",
+      "mag": "Tips & Discoveries",
       "degustations": "Our private tastings"
     },
     "legendeVignes": "Côte des Bar vineyards, in Colombé-le-Sec",
@@ -1125,7 +1121,8 @@
     },
     "gastro3": "With Chaource, a grower's champagne makes a lovely pairing, and rosé des Riceys goes well with local cooking. For more ideas, see our [recipes and food and champagne pairings](/recettes-accords-mets-champagne).",
     "shoppingTitre": "Troyes, a top spot for factory outlets",
-    "shoppingTexte": "Heir to a long textile tradition, Troyes is also a major shopping destination: its tourist office calls it the \"European capital of brand outlet centres\". On the edge of town, several factory outlet centres welcome bargain hunters all year round. The perfect day: shopping in the morning, a champagne tasting later on."
+    "shoppingTexte": "Heir to a long textile tradition, Troyes is also a major shopping destination: its tourist office calls it the \"European capital of brand outlet centres\". On the edge of town, several factory outlet centres welcome bargain hunters all year round. The perfect day: shopping in the morning, a champagne tasting later on.",
+    "venirTexte": "Can't make it out to the vineyards? We can introduce you to the champagnes of Aube winemakers right here in Troyes, at your home or at a venue of your choice.\n\nWe organise private tastings, sometimes with food and champagne pairings, in venues chosen for their setting and their friendly atmosphere.\n\nIt is also a chance to discover an estate and better understand its history, its village, its terroir and the craft of those who make its cuvées.\n\nAnd if you would rather explore the estates on your own, we can also recommend a few good addresses and point you towards winemakers who are well worth a visit.\n\nWhether you are passing through Troyes, staying in the region or simply curious about the champagnes of the Aube, we will help you find the option that suits you."
   },
   "notFound": {
     "metaTitle": "Page not found",
@@ -1135,7 +1132,7 @@
     "accueil": "Back to the home page",
     "terroirs": "The Aube terroirs",
     "degustations": "Private tastings",
-    "mag": "The Champagne Mag",
+    "mag": "Tips & Discoveries",
     "contact": "Looking for something specific? Write to us."
   },
   "espaceProPage": {

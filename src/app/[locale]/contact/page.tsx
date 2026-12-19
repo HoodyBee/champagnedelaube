@@ -39,14 +39,16 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
   return (
     <>
       <Breadcrumb locale={locale} items={[{ label: titre }]} />
-      <div className="mx-auto grid max-w-7xl gap-space-5 px-space-2 py-space-4 sm:px-space-4 lg:grid-cols-[1fr_1.4fr] lg:py-space-5">
-        <div>
+      {/* Mobile : titre, puis formulaire, puis photo et coordonnées. Ordinateur : formulaire à droite. */}
+      <div className="mx-auto grid max-w-7xl items-start gap-space-4 px-space-2 py-space-4 sm:px-space-4 lg:grid-cols-[1fr_1.4fr] lg:gap-x-space-5 lg:gap-y-0 lg:py-space-5">
+        <div className="lg:col-start-1 lg:row-start-1">
           {page?.surTitre && <p className="text-sur-titre text-bronze">{localize(page.surTitre, locale)}</p>}
           <h1 className="text-titre-post">{titre}</h1>
           <p className="mt-space-3 text-[1.125rem] text-gris-chaud">{localize(page?.intro, locale) ?? t("intro")}</p>
-
+        </div>
+        <div className="lg:col-start-1 lg:row-start-2">
           {contenu.image && (
-            <div className="mt-space-4 max-w-xs overflow-hidden rounded-carte">
+            <div className="max-w-xs overflow-hidden rounded-carte lg:mt-space-4">
               <Photo image={contenu.image} ratio="4/5" sizes="320px" />
             </div>
           )}
@@ -98,8 +100,9 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
           />
         </div>
 
-        <section aria-label={t("formTitle")} className="surface-chaude rounded-carte p-space-3 sm:p-space-4">
-          <ContactProfils />
+        <section aria-label={t("formTitle")} className="surface-chaude row-start-2 rounded-carte p-space-3 sm:p-space-4 lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">
+          {/* Formulaire « Particulier » ouvert d'emblée (le plus fréquent) ; un clic change de profil. */}
+          <ContactProfils initial="particulier" />
         </section>
       </div>
     </>

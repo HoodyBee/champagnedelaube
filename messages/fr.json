@@ -24,7 +24,7 @@
     "entreprises": "Entreprises & CSE",
     "particuliers": "Particuliers",
     "mariage": "Vos Grands Événements",
-    "mag": "Le Mag du Champagne",
+    "mag": "Conseils & découvertes",
     "menu": "Menu",
     "proEntreprises": "Espace Pro & Entreprises",
     "terroirHubLink": "Les terroirs de l'Aube",
@@ -93,7 +93,7 @@
     }
   },
   "home": {
-    "heroTitre": "Les champagnes de l'Aube, révélés par ceux qui les font.",
+    "heroTitre": "L'Aube, l'autre grand terroir du champagne",
     "pro": {
       "surTitre": "Restaurants · Cavistes · Hôtels",
       "titre": "Professionnels",
@@ -127,12 +127,12 @@
       },
       "degustation": {
         "valeur": "6 à 13",
-        "label": "personnes par dégustation, pendant 1 h 30"
+        "label": "personnes par dégustation, pendant 1 h 30 en moyenne"
       }
     },
     "metaTitle": "Champagnes de vignerons de la Côte des Bar | Champagne de l'Aube",
     "metaDescription": "Une sélection de vignerons indépendants de la Côte des Bar, des Riceys, de Montgueux et de Villenauxe-la-Grande, avec un interlocuteur unique à Troyes.",
-    "heroIntro": "Dégustations privées à Troyes ou chez vous, sélection de champagnes de vignerons indépendants : je vous fais découvrir les cuvées de caractère de l'Aube, et ceux qui les font.",
+    "heroIntro": "Des ruelles médiévales de Troyes aux coteaux escarpés de la Côte des Bar, en passant par la colline de Montgueux, l'Aube est un territoire qui ne laisse pas indifférent.\n\nIl y a une quinzaine d'années, je suis tombé sous le charme de cette région et j'ai choisi d'y rester. Son patrimoine, sa gastronomie, son art de vivre, mais aussi l'histoire et le travail de ses vignerons indépendants m'ont donné envie d'aller plus loin.\n\nAu fil des rencontres, j'ai découvert des femmes et des hommes passionnés, des histoires singulières et des champagnes qui méritent d'être connus.\n\nC'est cette richesse que j'ai envie de partager avec vous : des territoires à explorer, des vignerons à rencontrer et des champagnes de caractère à découvrir.\n\nBienvenue chez Champagne de l'Aube.",
     "heroCtaTerroir": "Découvrir le terroir",
     "entreesTitre": "Pour qui ?",
     "terroirSurTitre": "Le terroir",
@@ -172,8 +172,8 @@
     },
     "pepitesSurTitre": "Notre sélection du moment",
     "pepitesTitre": "Recevez notre sélection",
-    "pepitesIntro": "Dites-nous ce que vous aimez : nous vous envoyons par e-mail une sélection de champagnes de vignerons de l'Aube, choisis pour vous.",
-    "portraitsSurTitre": "Le Mag du Champagne",
+    "pepitesIntro": "Vous aimez les champagnes de caractère, les découvertes et les belles histoires de vignerons ?\n\nParlez-nous de vos envies. Nous vous proposons une sélection de cuvées issues de domaines indépendants de l'Aube, accompagnée de quelques informations pour mieux les connaître.\n\nNous vous mettons ensuite directement en relation avec les domaines concernés pour découvrir leurs cuvées et, si vous le souhaitez, passer commande auprès d'eux.\n\nNotre rôle : vous guider dans vos découvertes et vous faire connaître des vignerons qui méritent le détour.",
+    "portraitsSurTitre": "Conseils & découvertes",
     "portraitsTitre": "Rencontres et portraits de vignerons",
     "portraitsIntro": "Ceux qui font le champagne de l'Aube, dans leurs vignes et dans leurs caves.",
     "degustTitre": "Dégustations privées",
@@ -183,18 +183,18 @@
     "degustCta": "Organiser une dégustation privée",
     "degustCtaSecondaire": "En savoir plus",
     "proSurTitre": "Espace Pro & Entreprises",
-    "proTitre": "Votre interlocuteur auprès des vignerons de l'Aube",
-    "proIntro": "Nous représentons des domaines indépendants auprès des professionnels et des entreprises : nous les présentons, nous vous conseillons et nous développons leur présence, avec un seul interlocuteur.",
+    "proTitre": "Les bons vignerons, sans multiplier les interlocuteurs.",
+    "proIntro": "Restaurateurs, cavistes, hôtels, entreprises : trouver de nouveaux domaines, découvrir leurs cuvées et échanger avec plusieurs vignerons demande du temps. C'est justement là que nous intervenons.\n\nNous vous accompagnons dans la découverte des domaines indépendants de l'Aube, identifions les cuvées adaptées à vos besoins et facilitons vos échanges avec les vignerons.\n\nRecherche de nouveaux domaines, sélection de cuvées, présentation des producteurs, mise en relation et suivi des échanges : nous simplifions vos démarches et vous faisons gagner un temps précieux.\n\nUn interlocuteur pour découvrir plusieurs domaines, des contacts directs avec les vignerons et des échanges facilités. Les domaines restent vos interlocuteurs directs pour les commandes, la facturation et la livraison.",
     "proCarteTitre": "Restaurants, cavistes, hôtels",
     "proCarteTexte": "Bars, traiteurs et épiceries fines aussi : une carte de champagnes de vignerons, aux tarifs pro, et une dégustation avec votre équipe.",
     "proCarteCta": "Découvrir l'offre pro",
     "entCarteTitre": "Entreprises & CSE",
     "entCarteTexte": "Des coffrets composés avec des vignerons de l'Aube et des dégustations pour vos équipes et vos clients.",
     "entCarteCta": "Découvrir l'offre entreprises",
-    "magSurTitre": "Le Mag du Champagne",
+    "magSurTitre": "Conseils & découvertes",
     "magTitre": "Histoires de vignerons, de terroirs et d'accords",
     "magIntro": "Portraits, cépages, accords mets et champagnes, découvertes : le champagne de l'Aube raconté par ceux qui le font.",
-    "magCta": "Lire Le Mag du Champagne",
+    "magCta": "Tous nos conseils & découvertes",
     "finalTitre": "Une question, un projet ?",
     "finalTexte": "Une dégustation, une carte des vins, des coffrets pour vos équipes : écrivez-nous, nous revenons vers vous très vite.",
     "finalCta": "Nous écrire",
@@ -202,12 +202,14 @@
     "instagram": "Suivez-nous sur Instagram",
     "videoTitre": "Nos terroirs en un coup d'œil",
     "videoPhrase": "Quatre terroirs, de Villenauxe-la-Grande au nord-ouest jusqu'à la Côte des Bar et aux Riceys au sud : choisissez celui que vous voulez découvrir.",
-    "videoConsigne": "Cliquez sur un terroir (ou sur Troyes) pour le découvrir.",
+    "videoConsigne": "Cliquez sur un terroir pour le découvrir.",
     "videoRevoir": "Revoir",
     "videoVoir": "{nom} : découvrir ce terroir",
     "videoAlt": "Carte de l'Aube vue du ciel : les quatre terroirs de champagne, Villenauxe-la-Grande au nord-ouest, Montgueux près de Troyes, la Côte des Bar au sud-est et Les Riceys au sud. Images Google Earth.",
     "videoTroyes": "Troyes, capitale de l'Aube",
-    "heroCtaDemarche": "Notre démarche"
+    "heroCtaDemarche": "Notre démarche",
+    "heroSignature": "— Julien",
+    "proVigneronsAppel": "Vous êtes vigneron dans l'Aube ?"
   },
   "pro": {
     "arguments": {
@@ -298,7 +300,7 @@
       "lieu": {
         "domicile": "À domicile",
         "privatise": "Lieu privatisé",
-        "partenaire": "Chez un partenaire",
+        "partenaire": "Au domaine, chez un vigneron",
         "troyes": "À Troyes",
         "aDefinir": "À définir ensemble"
       }
@@ -417,7 +419,7 @@
     },
     "vigneron": "Vous êtes vigneron ? Présentez-nous votre domaine",
     "metaTitle": "Nous contacter à Troyes : vignerons, pros et particuliers",
-    "notreDemarcheLien": "Qui suis-je ? Mon parcours"
+    "notreDemarcheLien": "Notre démarche"
   },
   "newsletter": {
     "bar": {
@@ -530,7 +532,7 @@
     "metaTitle": "Champagne pour restaurants, cavistes et hôtels | Champagne de l'Aube",
     "metaDescription": "Des champagnes de vignerons indépendants de la Côte des Bar et de l'Aube pour votre carte : tarifs directs domaine, interlocuteur unique, dégustation dans votre établissement.",
     "h1": "Des champagnes de vignerons de l'Aube pour votre carte",
-    "intro": "Vous n'avez pas le temps d'aller jusqu'en Champagne pour dénicher et trier les cuvées ? C'est notre métier. Nous représentons des vignerons indépendants de l'Aube et faisons la sélection pour vous : des champagnes de caractère, choisis selon l'identité de votre établissement (bistrot, restaurant gastronomique, caviste, hôtel ou palace), vos valeurs (bio, biodynamie…) et votre budget, du champagne d'apéritif à la cuvée d'exception.",
+    "intro": "Vous manquez de temps pour parcourir les vignobles, rencontrer les domaines et découvrir de nouvelles cuvées ? C'est justement là que nous pouvons vous accompagner.\n\nNous partons à la rencontre de vignerons indépendants de l'Aube et sélectionnons des domaines et des cuvées pour leur identité, leur savoir-faire et leur singularité.\n\nBistrot, restaurant gastronomique, caviste, hôtel ou établissement haut de gamme : nous recherchons avec vous des champagnes en accord avec l'identité de votre établissement, vos attentes, vos valeurs (luxe, bio, biodynamie, pratiques environnementales…) et votre budget.\n\nConcrètement, nous vous faisons gagner du temps : présentation des domaines, découverte des cuvées, conseils pour votre carte, organisation de dégustations avec votre équipe et mise en relation directe avec les vignerons.\n\nVous bénéficiez d'un interlocuteur privilégié pour découvrir plusieurs domaines, comparer les propositions et faciliter vos échanges avec les producteurs.",
     "ctaGrille": "Recevoir notre sélection et ses tarifs pro",
     "ctaDegustation": "Organiser une dégustation",
     "profilsTitre": "Pour quels établissements ?",
@@ -571,21 +573,19 @@
     "etablissementCta": "Proposer un partenariat",
     "contactTitre": "Une question ? Écrivez-nous",
     "contactIntro": "Une carte des vins à composer, un échantillon, un rendez-vous : dites-nous ce qu'il vous faut, nous vous répondons rapidement.",
-    "intro2": "Concrètement : nous vous présentons les domaines, nous vous conseillons pour votre carte, nous organisons une dégustation avec votre équipe, et vous gardez un interlocuteur unique, avec des tarifs professionnels.",
-    "intro3": "Un champagne de vigneron sur votre carte, c'est une histoire à raconter à vos clients et une vraie différence."
+    "appel": "Donnez une place aux vignerons indépendants de l'Aube dans votre sélection."
   },
   "vigneronsPage": {
     "metaTitle": "Notre sélection : champagnes de vignerons de l'Aube",
     "metaDescription": "Les vignerons indépendants de notre sélection, de la Côte des Bar à Villenauxe-la-Grande : leurs villages, leurs cépages, leurs méthodes et leurs cuvées.",
     "surTitre": "Cuvées, découvertes et coups de cœur",
     "h1": "Notre sélection du moment",
-    "intro": "Une sélection vivante, qui évolue au fil des rencontres : des domaines indépendants de l'Aube, leurs cuvées et les personnes qui les élaborent.",
+    "intro": "Des domaines indépendants, des cuvées de caractère et surtout des femmes et des hommes qui ont une histoire à raconter.\n\nNotre sélection se construit au fil des rencontres, des découvertes et de nos recherches. Elle évolue au gré des saisons, des nouveautés et des belles surprises que nous réserve le vignoble de l'Aube.\n\nChaque domaine est choisi pour son identité, son savoir-faire et ce qui le rend singulier.",
     "filtres": "Filtrer les domaines",
     "tous": "Tous",
     "aucun": "Aucun domaine ne correspond à ce filtre pour le moment.",
     "count": "{count, plural, one {# domaine} other {# domaines}}",
     "domainesTitre": "Les domaines de la sélection",
-    "bientot": "Notre sélection s'enrichit au fil des rencontres et de nos recherches ciblées.",
     "demarcheLien": "Comment je travaille avec les vignerons"
   },
   "vigneronPage": {
@@ -675,7 +675,7 @@
     "carte": "Voir sur la carte",
     "privesTitre": "Un mariage, un baptême, une commande groupée ?",
     "privesTexte": "Nous vous conseillons des champagnes de vignerons pour vos grandes occasions, aux tarifs directs vignerons.",
-    "accroche": "Le champagne se découvre, se partage et se raconte.",
+    "accroche": "Des champagnes à découvrir, des histoires à connaître.",
     "texte": "Le temps d'une dégustation privée, découvrez les champagnes de vignerons indépendants de l'Aube, leurs terroirs et ceux qui les élaborent. Entre amis, en famille ou pour une occasion particulière, nous composons avec vous un moment sur mesure. À Troyes, ailleurs dans l'Aube ou selon vos envies : la Côte des Bar vient à vous.",
     "signature": "La Côte des Bar vient à vous.",
     "ctaOrganiser": "Organiser une dégustation privée",
@@ -694,7 +694,7 @@
     "lieux": {
       "domicile": "À domicile",
       "privatise": "Dans un lieu privatisé",
-      "partenaire": "Chez un partenaire",
+      "partenaire": "Au domaine, chez un vigneron",
       "troyes": "À Troyes"
     },
     "touristesTitre": "De passage à Troyes ?",
@@ -703,11 +703,7 @@
     "formTexte": "L'occasion, le lieu, le nombre de personnes, une date : quelques mots suffisent. Nous revenons vers vous très vite avec une proposition.",
     "evenementsTitre": "Un mariage, un baptême, une commande groupée ?",
     "touristesLien": "Que faire à Troyes autour du champagne",
-    "presentation": "Chez Champagne de l'Aube, nous vous faisons découvrir les champagnes de vignerons indépendants de l'Aube, leurs terroirs et celles et ceux qui les élaborent. Entre amis, en famille, pour un anniversaire ou un rendez-vous professionnel, je compose avec vous un moment sur mesure, à Troyes, ailleurs dans l'Aube ou chez vous.",
-    "passageTitre": "De passage à Troyes ?",
-    "passageTexte1": "Pas le temps de filer jusqu'à la Côte des Bar ? Ou alors trop de villages, trop de maisons, et aucune idée de laquelle choisir ? Vous savez quoi ? C'est la Côte des Bar qui vient à vous : je vous fais découvrir les cuvées des vignerons et leur histoire, sans que vous ayez à bouger, et parfois même avec les vignerons en personne.",
-    "passageTexte2": "Vous ne saviez pas qu'on faisait du champagne dans le coin ? Personne ne vous en voudra… à condition de ne pas repartir sans avoir découvert nos pépites, que j'ai soigneusement choisies pour vous.",
-    "passageCta": "Organiser ma dégustation",
+    "presentation": "Derrière chaque bouteille, il y a bien plus qu'une étiquette : un village, un terroir, une histoire et surtout des femmes et des hommes qui ont choisi d'élaborer le champagne à leur manière.\n\nC'est cette richesse et cette diversité que je souhaite vous faire découvrir à travers des dégustations consacrées aux vignerons indépendants de l'Aube, à leurs domaines, à leurs méthodes de travail et aux particularités de leurs cuvées.\n\nQue vous soyez de passage à Troyes, dans le cadre d'un séjour ou d'une rencontre professionnelle, chaque dégustation est une occasion d'explorer différentes expressions du vignoble aubois.\n\nÀ Troyes, ailleurs dans l'Aube ou chez vous, nous pouvons également proposer des accords mets et champagnes, pour découvrir les associations possibles entre les produits et les cuvées sélectionnées.\n\nNul besoin d'être œnologue ou de connaître le champagne sur le bout des doigts. Ici, pas de cours magistral ni de vocabulaire compliqué. L'idée est simplement de prendre le temps de découvrir, de comparer et de porter un autre regard sur le champagne, à travers celles et ceux qui l'élaborent.\n\nSi une cuvée retient votre attention, je peux vous orienter directement vers le domaine concerné afin d'obtenir davantage d'informations et, si vous le souhaitez, de prendre contact avec le vigneron pour une éventuelle commande.",
     "proSurTitre": "Bars · Restaurants · Entreprises · Organisateurs",
     "proTitre": "Vous organisez un événement ?",
     "proTexte1": "Vous êtes un bar, un restaurant, une entreprise ou un organisateur, et vous cherchez une animation qui a du goût ? Nous vous proposons une dégustation animée, une soirée autour du champagne ou une rencontre avec les vignerons de notre sélection, pour vos clients, vos équipes ou vos invités.",
@@ -716,8 +712,11 @@
     "partenariatTitre": "Et si on travaillait ensemble ?",
     "partenariatTexte": "Vous êtes un établissement (bar, restaurant, caviste, hôtel) et vous souhaitez faire un partenariat avec nous ? N'hésitez pas à nous contacter : on en parle volontiers autour d'un verre… de champagne, évidemment.",
     "partenariatCta": "Proposer un partenariat",
-    "presentation2": "Ici, pas de cours magistral ni de jargon : on goûte, on échange, on rit, et chacun repart avec ses préférences. Simple curieux, amoureux du champagne ou fin connaisseur : chacun y trouve son bonheur, et les passionnés auront de quoi discuter. Et à l'issue de la dégustation, si une cuvée vous fait craquer, c'est la meilleure occasion pour commander vos bouteilles en direct auprès du vigneron, sans pression ni obligation d'achat.",
-    "notreDemarcheLien": "Qui suis-je ? Mon parcours"
+    "notreDemarcheLien": "Notre démarche",
+    "autonomieTitre": "Envie de découvrir les domaines par vous-même ?",
+    "autonomieTexte": "Vous souhaitez profiter de votre séjour dans l'Aube pour visiter des vignerons, découvrir leurs caves et explorer les villages viticoles ? Je peux également vous conseiller quelques belles adresses et vous orienter dans vos recherches pour organiser vos visites en toute autonomie.\n\nN'hésitez pas à me contacter pour échanger sur vos envies et préparer votre découverte du vignoble aubois.",
+    "autonomieSignature": "À la découverte des terroirs et des savoir-faire des vignerons de l'Aube.",
+    "autonomieCta": "Me contacter"
   },
   "evenementsPage": {
     "metaTitle": "Champagne de mariage à Troyes et dans l'Aube : nos conseils",
@@ -765,10 +764,10 @@
     "formTexte": "Racontez-nous votre projet : nous revenons vers vous très vite avec des propositions."
   },
   "mag": {
-    "metaTitle": "Le Mag du Champagne : vignerons, terroirs et accords",
+    "metaTitle": "Conseils & découvertes : vignerons, terroirs et accords",
     "metaDescription": "Tout savoir sur le champagne, accords mets & champagne et portraits de vignerons de la Côte des Bar, des Riceys, de Montgueux et de Villenauxe-la-Grande.",
     "surTitre": "Portraits, terroirs, accords",
-    "h1": "Le Mag du Champagne",
+    "h1": "Conseils & découvertes",
     "intro": "Des vignerons, des villages, des cépages et des accords : les histoires que nous rapportons du terrain, de Montgueux aux Riceys.",
     "filtres": "Filtrer par rubrique",
     "tous": "Tout",
@@ -777,10 +776,10 @@
     "vide": "Les premiers articles arrivent très bientôt.",
     "lire": "Lire l'article",
     "voirRubrique": "Toute la rubrique",
-    "retour": "Tous les articles du Mag",
+    "retour": "Tous nos conseils & découvertes",
     "vignerons": "Les vignerons de cet article",
     "lies": "Articles liés",
-    "vigneronMag": "Ils en parlent dans Le Mag",
+    "vigneronMag": "Ils en parlent dans Conseils & découvertes",
     "rubriques": {
       "actualites": "Actu",
       "accords": "Accords mets & champagne",
@@ -789,7 +788,7 @@
       "autresHorizons": "Autres horizons",
       "champagneArt": "Champagne & art"
     },
-    "autresRubriques": "Les autres rubriques du Mag",
+    "autresRubriques": "Les autres rubriques",
     "rubriquesIntro": {
       "actualites": "Rendez-vous du vignoble, calendrier des journées du vin et de la gastronomie, nouvelles de nos vignerons.",
       "accords": "Recettes et accords mets & champagne, de l'entrée au dessert, avec les cuvées de vignerons de l'Aube.",
@@ -801,7 +800,7 @@
     "tousLesArticles": "Tous les articles",
     "dansLeMag": "Pour aller plus loin",
     "plusLoin": "Continuer la découverte",
-    "rubriquesNav": "Les rubriques du Mag",
+    "rubriquesNav": "Les rubriques",
     "tousArticlesRubrique": "Tous les articles « {rubrique} »",
     "lienDegustations": "Nos dégustations privées de champagnes de vignerons, à Troyes ou chez vous",
     "lienSelection": "Notre sélection du moment : les vignerons de l'Aube que nous suivons",
@@ -816,8 +815,8 @@
     },
     "rubriquesMeta": {
       "actualites": {
-        "title": "Actualités du Mag : vignerons, rendez-vous et calendrier",
-        "description": "Les actualités du Mag du Champagne : rendez-vous du vignoble, calendrier des journées du vin et de la gastronomie, et nouvelles de nos vignerons de l'Aube."
+        "title": "Actualités : vignerons, rendez-vous et calendrier",
+        "description": "Les actualités de Conseils & découvertes : rendez-vous du vignoble, calendrier des journées du vin et de la gastronomie, et nouvelles de nos vignerons de l'Aube."
       }
     },
     "encartMarketing": {
@@ -828,10 +827,10 @@
     "etiquette": "Thème",
     "etiquettesArticle": "Thèmes de l'article",
     "tousArticlesEtiquette": "Tous les articles du thème « {etiquette} »",
-    "etiquettesNav": "Les thèmes du Mag",
+    "etiquettesNav": "Les thèmes",
     "themesMeta": {
       "champagne-art": {
-        "title": "Champagne & art : musique, cinéma et culture | Le Mag",
+        "title": "Champagne & art : musique, cinéma et culture",
         "description": "Le champagne dans la musique, le cinéma, l'art et la culture : quand les bulles s'invitent sur scène, à l'écran ou au musée. Tous nos articles sur le sujet."
       }
     }
@@ -994,7 +993,7 @@
     "pdfTexte": "Le marronnier complet, à imprimer ou à partager avec votre équipe. Indiquez votre e-mail, nous vous l'envoyons et le téléchargement démarre tout de suite.",
     "pdfBouton": "Recevoir le PDF",
     "pdfTelecharger": "Télécharger le calendrier (PDF)",
-    "pdfSurTitre": "Le Mag du Champagne · Champagne de l'Aube",
+    "pdfSurTitre": "Conseils & découvertes · Champagne de l'Aube",
     "pdfDocTitre": "Le marronnier {annee} du vin et de la gastronomie",
     "pdfIntro": "Journées des cépages, de la gastronomie et des spiritueux, grands rendez-vous et nos événements : le calendrier éditorial pour préparer vos publications et vos animations. Dates vérifiées ; « à confirmer » quand l'organisateur ne les a pas encore annoncées."
   },
@@ -1023,7 +1022,6 @@
     "selectionTexte": "Les champagnes de vignerons que nous avons choisis, terroir par terroir.",
     "selectionBouton": "Voir notre sélection",
     "tastingBouton": "Le découvrir en dégustation",
-    "sourcesNote": "Chaque fait de cette page est recoupé par au moins deux sources. Les chiffres qui divergent d'une source à l'autre ne sont pas donnés.",
     "illustration": "Photo d'illustration",
     "intro": "Le champagne naît de huit cépages autorisés par l'appellation : trois grands, le pinot noir, le chardonnay et le meunier, et cinq plus rares. Dans l'Aube, le pinot noir est majoritaire dans la [Côte des Bar](/la-cote-des-bar), tandis que le chardonnay domine à [Montgueux](/montgueux) et à [Villenauxe-la-Grande](/villenauxe-la-grande). Pour les goûter, rejoignez l'une de [nos dégustations](/tasting-troyes) ou découvrez [notre sélection](/vignerons).",
     "gouterTitre": "Envie de le découvrir ?",
@@ -1071,7 +1069,7 @@
     "fil": "Troyes, capitale de l'Aube",
     "surTitre": "Troyes · Aube",
     "titre": "Troyes, capitale de l'Aube",
-    "intro": "Capitale de l'Aube et ancienne capitale des comtes de Champagne, Troyes est le point de départ idéal vers les vignobles : la colline de Montgueux est à une dizaine de kilomètres, la Côte des Bar à une demi-heure environ. C'est ici que nous organisons nos dégustations privées de champagnes de vignerons de l'Aube, avec l'envie de vous faire aimer notre ville autant que nos vins.",
+    "intro": "Il y a une quinzaine d'années, j'ai découvert Troyes. Je suis tombé sous le charme de cette ville et j'ai choisi d'y rester.\n\nCapitale de l'Aube et ancienne capitale des comtes de Champagne, Troyes occupe une place particulière dans notre histoire. Si la ville n'est pas un vignoble à proprement parler, elle constitue un point de départ privilégié pour partir à la découverte des terroirs champenois de l'Aube.\n\nÀ quelques kilomètres seulement, la colline de Montgueux et ses coteaux de chardonnay. Un peu plus au sud-est, la Côte des Bar, ses villages viticoles, ses paysages et ses vignerons de caractère.\n\nC'est aussi depuis Troyes que nous pouvons vous faire découvrir ces territoires, leurs champagnes, et les femmes et les hommes qui les font vivre.",
     "cta": "Organiser une dégustation privée",
     "histoireTitre": "Troyes, capitale historique de la Champagne",
     "histoire1": "Au Moyen Âge, Troyes est la capitale des comtes de Champagne. La ville prospère grâce aux foires de Champagne : six grandes foires rythment alors l'année dans la région, deux à Provins, une à Lagny, une à Bar-sur-Aube et deux à Troyes, la « foire chaude », l'été, et la « foire froide », à l'automne. Marchands et changeurs viennent de toute l'Europe.",
@@ -1095,8 +1093,6 @@
     "trajetsColTrajet": "Depuis Troyes",
     "vignobleTexte": "À Montgueux, la colline de craie est plantée surtout en chardonnay. Plus au sud, la Côte des Bar est le royaume du pinot noir, et Les Riceys produisent trois appellations : champagne, coteaux champenois et rosé des Riceys.",
     "venirTitre": "De passage à Troyes ? Le champagne vient à vous",
-    "venirTexte1": "Vous n'avez pas le temps de prendre la route des vignobles ? Nous vous faisons goûter les champagnes de vignerons de l'Aube à Troyes, chez vous ou dans le lieu de votre choix, avec l'histoire de leurs villages et de ceux qui les élaborent.",
-    "venirTexte2": "Entre amis, en famille, pour une occasion particulière ou un séjour : dites-nous ce qui vous ferait plaisir, et nous composons la dégustation avec vous.",
     "gastroTitre": "Gastronomie et savoir-faire troyens",
     "gastro1": "À Troyes, la gourmandise est une affaire sérieuse. Sa spécialité la plus célèbre, l'andouillette de Troyes, fait la fierté des charcutiers de la ville ; on la savoure notamment gratinée au chaource. Le chaource, justement : un fromage AOP à pâte molle et croûte fleurie, fabriqué au sud de Troyes, dans l'Aube et dans l'Yonne voisine. Un pur régal.",
     "gastro2": "Le terroir aubois réserve d'autres belles surprises : le cidre du Pays d'Othe, le verger de l'Aube, les bières des petites brasseries artisanales du département, en plein renouveau, et, en ville, d'excellents chocolatiers, dont un Meilleur Ouvrier de France, entourés de nombreux artisans gourmands. De quoi composer un panier 100 % aubois.",
@@ -1106,7 +1102,7 @@
       "montgueux": "Montgueux, le chardonnay aux portes de Troyes",
       "cdb": "La Côte des Bar, terre de pinot noir",
       "cepages": "Les cépages de l'appellation Champagne",
-      "mag": "Le Mag du Champagne",
+      "mag": "Conseils & découvertes",
       "degustations": "Nos dégustations privées"
     },
     "legendeVignes": "Vignes de la Côte des Bar, à Colombé-le-Sec",
@@ -1125,7 +1121,8 @@
     },
     "gastro3": "Avec le chaource, un champagne de vigneron fait un bel accord, et le rosé des Riceys accompagne volontiers la cuisine du terroir. Pour d'autres idées, voyez nos [recettes et accords mets et champagne](/recettes-accords-mets-champagne).",
     "shoppingTitre": "Troyes, haut lieu des magasins d'usine",
-    "shoppingTexte": "Héritière d'une longue tradition textile, Troyes est aussi une grande destination shopping : son office de tourisme la présente comme la « capitale européenne des centres de marques ». Aux portes de la ville, plusieurs centres de magasins d'usine accueillent les amateurs de bonnes affaires toute l'année. Une journée idéale : shopping le matin, dégustation de champagne en fin de journée."
+    "shoppingTexte": "Héritière d'une longue tradition textile, Troyes est aussi une grande destination shopping : son office de tourisme la présente comme la « capitale européenne des centres de marques ». Aux portes de la ville, plusieurs centres de magasins d'usine accueillent les amateurs de bonnes affaires toute l'année. Une journée idéale : shopping le matin, dégustation de champagne en fin de journée.",
+    "venirTexte": "Vous n'avez pas la possibilité de prendre la route des vignobles ? Nous pouvons vous faire découvrir les champagnes de vignerons de l'Aube directement à Troyes, chez vous ou dans le lieu de votre choix.\n\nNous organisons des dégustations privées, parfois accompagnées d'accords mets et champagnes, dans des lieux choisis pour leur cadre et leur convivialité.\n\nC'est aussi l'occasion de découvrir un domaine, de mieux comprendre son histoire, son village, son terroir et le savoir-faire de celles et ceux qui élaborent ses cuvées.\n\nEt si vous préférez partir à la découverte des domaines par vous-même, nous pouvons également vous conseiller quelques belles adresses et vous orienter vers les vignerons qui méritent une visite.\n\nQue vous soyez de passage à Troyes, en séjour dans la région ou simplement curieux de découvrir les champagnes de l'Aube, nous vous aidons à trouver la formule qui vous correspond."
   },
   "notFound": {
     "metaTitle": "Page introuvable",
@@ -1135,7 +1132,7 @@
     "accueil": "Retour à l'accueil",
     "terroirs": "Les terroirs de l'Aube",
     "degustations": "Dégustations privées",
-    "mag": "Le Mag du Champagne",
+    "mag": "Conseils & découvertes",
     "contact": "Vous cherchiez quelque chose de précis ? Écrivez-nous."
   },
   "espaceProPage": {
