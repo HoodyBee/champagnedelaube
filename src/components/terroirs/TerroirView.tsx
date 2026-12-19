@@ -62,7 +62,7 @@ export async function TerroirView({ cle, locale }: { cle: TerroirKey; locale: Lo
               </dl>
             )}
           </div>
-          <Photo image={t.image} ratio="4/3" sizes="(min-width: 1024px) 50vw, 100vw" priority compactMobile className="lg:order-2" />
+          <Photo image={t.image} ratio="4/3" sizes="(min-width: 1024px) 50vw, 100vw" priority quality={85} compactMobile className="lg:order-2" />
         </div>
       </section>
 

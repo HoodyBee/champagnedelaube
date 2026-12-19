@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Paragraphes } from "@/components/ui/Paragraphes";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { TerroirsVideo } from "@/components/home/TerroirsVideo";
 import { VIDEO_ACCUEIL } from "@/lib/video-accueil";
@@ -82,6 +83,7 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
                       alt=""
                       fill
                       sizes="(min-width: 1024px) 25vw, 50vw"
+                      quality={85}
                       className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                       style={img.position ? { objectPosition: img.position } : undefined}
                     />
@@ -105,7 +107,7 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
   );
 
   // Alternance blanc / crème clair, quelles que soient les sections affichées.
-  const sections = ["degustations", ...(portraits.length ? ["portraits"] : []), "pepites", "pro", "mag", "calendrier"] as const;
+  const sections = ["mag", "degustations", ...(portraits.length ? ["portraits"] : []), "pepites", "pro", "calendrier"] as const;
   const fond = (id: (typeof sections)[number]) => (sections.indexOf(id) % 2 === 1 ? "chaude" : "blanc");
 
   // Données structurées : l'organisation et son activité locale à Troyes.
@@ -150,16 +152,18 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
             Le voile crème est seulement derrière la colonne de texte, pour la lisibilité. */}
         {a.hero.image && (
           <div aria-hidden="true" className="absolute inset-0">
-            <Image src={a.hero.image.src} alt="" fill sizes="100vw" priority className="object-cover" style={a.hero.image.position ? { objectPosition: a.hero.image.position } : undefined} />
+            <Image src={a.hero.image.src} alt="" fill sizes="100vw" priority quality={85} className="object-cover" style={a.hero.image.position ? { objectPosition: a.hero.image.position } : undefined} />
           </div>
         )}
-        <div className="relative mx-auto grid max-w-7xl items-center gap-space-3 px-space-2 pb-space-3 pt-space-3 sm:px-space-4 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] lg:gap-space-4">
-          <div className="rounded-carte bg-creme-clair/[0.93] p-space-3 shadow-[0_10px_40px_-20px_rgba(30,30,32,0.35)] sm:p-space-4 lg:px-space-4 lg:py-space-3">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-space-3 px-space-2 pb-space-3 pt-space-2 sm:px-space-4 sm:pt-space-3 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] lg:gap-space-4">
+          <div className="rounded-carte bg-creme-clair/[0.93] px-space-2 py-space-2 shadow-[0_10px_40px_-20px_rgba(30,30,32,0.35)] sm:p-space-4 lg:px-space-4 lg:py-space-3">
             {a.hero.surTitre && <p className="mb-space-2 text-sur-titre text-bronze">{a.hero.surTitre}</p>}
             <h1 id="accueil-titre" className="text-balance text-titre-post lg:text-[2.5rem] lg:leading-[1.12] xl:text-[2.75rem]">
               {a.hero.titre ?? t("heroTitre")}
             </h1>
-            <p className="mt-space-2 max-w-xl text-[1.0625rem] leading-relaxed text-anthracite/90 xl:text-[1.125rem]">{a.hero.intro ?? t("heroIntro")}</p>
+            <div className="mt-space-2 max-w-xl">
+              <Paragraphes texte={a.hero.intro ?? t("heroIntro")} espace="mt-space-1" className="text-[1.0625rem] leading-relaxed text-anthracite/90" />
+            </div>
             {/* Signature : mène à « Notre démarche » quand la page est publiée. */}
             <p className="mt-space-1 text-[1.5rem] italic text-bronze">
               {demarche ? (
@@ -197,6 +201,24 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
         </div>
       </section>
 
+      {/* 2. Le Mag du Champagne, juste après les cartes des terroirs */}
+      <Section id="le-mag" fond={fond("mag")} surTitre={t("magSurTitre")} titre={t("magTitre")} intro={t("magIntro")}>
+        {derniers.length > 0 && (
+          <ul className="grid gap-space-4 sm:grid-cols-2 lg:grid-cols-3">
+            {derniers.map((x) => (
+              <li key={x.slug}>
+                <MagCard article={x} labels={labels} lire={tMag("lire")} sponsored={tLegal("sponsored")} />
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className={`text-center ${derniers.length ? "mt-space-4" : ""}`}>
+          <ButtonLink href={nav.mag.href} variant="secondaire">
+            {t("magCta")}
+          </ButtonLink>
+        </div>
+      </Section>
+
       <Chiffres items={chiffres} />
 
       {/* Les 4 cartes des terroirs sont maintenant dans la liste de la section vidéo, plus haut
@@ -205,7 +227,7 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
       {/* 3. Dégustations privées : section immersive, bien repérable */}
       <Section id="degustations-privees" fond={fond("degustations")}>
         <div className="grid items-center gap-space-4 lg:grid-cols-[1.15fr_1fr] lg:gap-space-5">
-          <Photo image={a.degustationImage} ratio="4/3" sizes="(min-width: 1024px) 55vw, 100vw" placeholder="sobre" placeholderText={t("photoAVenir")} />
+          <Photo image={a.degustationImage} ratio="4/3" sizes="(min-width: 1024px) 55vw, 100vw" quality={85} placeholder="sobre" placeholderText={t("photoAVenir")} />
           <div>
             <LineIcon name="degustation" size={32} className="text-or" />
             <h2 className="mt-space-2 text-titre-section sm:text-[2.25rem]">{a.degustationTitre ?? t("degustTitre")}</h2>
@@ -244,7 +266,9 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
           <div>
             <p className="text-sur-titre text-bronze">{t("pepitesSurTitre")}</p>
             <h2 id="pepites-titre" className="mt-space-1 text-titre-section sm:text-[2rem]">{a.pepitesTitre ?? t("pepitesTitre")}</h2>
-            <p className="mt-space-2 max-w-xl text-[1.0625rem] text-gris-chaud">{a.pepitesIntro ?? t("pepitesIntro")}</p>
+            <div className="mt-space-2 max-w-xl">
+              <Paragraphes texte={a.pepitesIntro ?? t("pepitesIntro")} className="text-[1.0625rem] text-gris-chaud" />
+            </div>
             <div className="mt-space-3">
               <CatalogueDialog variant="secondaire" />
             </div>
@@ -301,24 +325,6 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
           <p className="text-[1.125rem] font-bold">{t("proVigneronsAppel")}</p>
           <ButtonLink href={nav.pro[1].href} variant="secondaire">
             {tNav("proVignerons")} <span aria-hidden="true">→</span>
-          </ButtonLink>
-        </div>
-      </Section>
-
-      {/* 7. Le Mag du Champagne */}
-      <Section id="le-mag" fond={fond("mag")} surTitre={t("magSurTitre")} titre={t("magTitre")} intro={t("magIntro")}>
-        {derniers.length > 0 && (
-          <ul className="grid gap-space-4 sm:grid-cols-2 lg:grid-cols-3">
-            {derniers.map((x) => (
-              <li key={x.slug}>
-                <MagCard article={x} labels={labels} lire={tMag("lire")} sponsored={tLegal("sponsored")} />
-              </li>
-            ))}
-          </ul>
-        )}
-        <div className={`text-center ${derniers.length ? "mt-space-4" : ""}`}>
-          <ButtonLink href={nav.mag.href} variant="secondaire">
-            {t("magCta")}
           </ButtonLink>
         </div>
       </Section>

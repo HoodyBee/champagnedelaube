@@ -21,6 +21,9 @@ const nextConfig: NextConfig = {
   images: {
     // Images hébergées par Sanity.
     remotePatterns: [{ protocol: "https", hostname: "cdn.sanity.io" }],
+    // Qualités autorisées (obligatoire depuis Next.js 16 : une valeur hors liste est ramenée à 75).
+    // 80 : réglage courant ; 85 : grandes photos (fond de l'accueil, pages terroirs, Dégustations privées).
+    qualities: [75, 80, 85],
   },
   turbopack: {
     rules: {

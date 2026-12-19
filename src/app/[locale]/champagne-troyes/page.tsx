@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Paragraphes } from "@/components/ui/Paragraphes";
 import { PHOTOS_TROYES as PHOTOS } from "@/lib/troyes-photos";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { DansLeMag } from "@/components/mag/DansLeMag";
@@ -76,10 +77,10 @@ export default async function TroyesPage({ params }: PageProps<"/[locale]/champa
           <div className="lg:order-1">
             <p className="text-sur-titre text-bronze">{t("surTitre")}</p>
             <h1 className="mt-space-2 text-titre-post">{t("titre")}</h1>
-            <p className="mt-space-3 max-w-xl text-[1.125rem] text-gris-chaud">{t("intro")}</p>
-            <ButtonLink href={DEMANDE} className="mt-space-3">
-              {t("cta")}
-            </ButtonLink>
+            {/* Pas de bouton ici (trop insistant) : celui du bloc « De passage à Troyes » suffit. */}
+            <div className="mt-space-3 max-w-xl">
+              <Paragraphes texte={t("intro")} className="text-[1.125rem] text-gris-chaud" />
+            </div>
           </div>
           <Photo image={hero} ratio="4/3" sizes="(min-width: 1024px) 50vw, 100vw" priority compactMobile className="lg:order-2" />
         </div>
@@ -97,8 +98,9 @@ export default async function TroyesPage({ params }: PageProps<"/[locale]/champa
           </div>
           <aside aria-labelledby="venir-titre" className="rounded-carte border border-filet bg-creme-clair p-space-3 sm:p-space-4">
             <h2 id="venir-titre" className="text-[1.375rem] font-bold leading-tight">{t("venirTitre")}</h2>
-            <p className="mt-space-2">{t("venirTexte1")}</p>
-            <p className="mt-space-1 text-gris-chaud">{t("venirTexte2")}</p>
+            <div className="mt-space-2">
+              <Paragraphes texte={t("venirTexte")} espace="mt-space-1" />
+            </div>
             <ButtonLink href={DEMANDE} className="mt-space-3">
               {t("cta")}
             </ButtonLink>

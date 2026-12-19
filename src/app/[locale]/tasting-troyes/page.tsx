@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Paragraphes } from "@/components/ui/Paragraphes";
 import { Link } from "@/i18n/navigation";
 import { notreDemarchePubliee } from "@/lib/notre-demarche";
 import { DansLeMag } from "@/components/mag/DansLeMag";
@@ -90,8 +91,9 @@ export default async function DegustationsPage({ params }: PageProps<"/[locale]/
         texteDabordMobile
         ratioPhoto="1/1"
       >
-        <p className="mt-space-2 max-w-xl text-pretty text-[1.0625rem] text-gris-chaud">{t("presentation")}</p>
-        <p className="mt-space-2 max-w-xl text-pretty text-[1.0625rem] text-gris-chaud">{t("presentation2")}</p>
+        <div className="mt-space-2 max-w-xl">
+          <Paragraphes texte={t("presentation")} className="text-pretty text-[1.0625rem] text-gris-chaud" />
+        </div>
         <p className="mt-space-2 max-w-xl text-[1.0625rem] text-gris-chaud">
           <strong className="font-bold italic text-bronze">{t("signature")}</strong>
         </p>
@@ -105,14 +107,17 @@ export default async function DegustationsPage({ params }: PageProps<"/[locale]/
       </Hero>
       {p.chiffres.length > 0 && <Chiffres items={chiffres} />}
 
-      {/* 1. Les particuliers de passage à Troyes */}
+      {/* Découvrir les domaines par soi-même (remplace l'ancien bloc « De passage à Troyes », devenu doublon
+          du texte d'ouverture). */}
       <Section id="de-passage">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-titre-section sm:text-[2rem]">{t("passageTitre")}</h2>
-          <p className="mt-space-2 text-[1.125rem] text-gris-chaud">{t("passageTexte1")}</p>
-          <p className="mt-space-2 text-[1.125rem] text-gris-chaud">{t("passageTexte2")}</p>
+          <h2 className="text-titre-section sm:text-[2rem]">{t("autonomieTitre")}</h2>
+          <div className="mt-space-2">
+            <Paragraphes texte={t("autonomieTexte")} className="text-[1.125rem] text-gris-chaud" />
+          </div>
+          <p className="mt-space-3 text-[1.25rem] font-bold italic text-bronze">{t("autonomieSignature")}</p>
           <div className="mt-space-3 flex flex-col items-start gap-space-2 sm:flex-row sm:items-center">
-            <ButtonLink href={{ pathname: HREF, hash: "organiser" }}>{t("passageCta")}</ButtonLink>
+            <ButtonLink href="/contact">{t("autonomieCta")}</ButtonLink>
             <Link href="/champagne-troyes" className="inline-flex min-h-11 items-center gap-1 text-sur-titre-petit underline decoration-or underline-offset-4 hover:text-bronze">
               {t("touristesLien")} <span aria-hidden="true">→</span>
             </Link>

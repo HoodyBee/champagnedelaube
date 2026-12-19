@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Paragraphes } from "./Paragraphes";
 import { Photo } from "./Photo";
 import type { Img } from "./types";
 
@@ -41,7 +42,11 @@ export function Hero({
         <div className={texteDabordMobile ? "lg:order-1" : "order-2 lg:order-1"}>
           {surTitre && <p className="text-sur-titre text-bronze">{surTitre}</p>}
           <h1 className="mt-space-2 max-w-[18ch] text-balance text-titre-post">{titre}</h1>
-          {intro && <p className="mt-space-3 max-w-lg text-pretty text-[1.125rem] text-gris-chaud">{intro}</p>}
+          {intro && (
+            <div className="mt-space-3 max-w-lg">
+              <Paragraphes texte={intro} className="text-pretty text-[1.125rem] text-gris-chaud" />
+            </div>
+          )}
           {children}
           {actions && <div className="mt-space-4 flex flex-col gap-space-1 sm:flex-row sm:flex-wrap">{actions}</div>}
         </div>

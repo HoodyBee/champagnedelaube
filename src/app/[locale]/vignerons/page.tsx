@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Paragraphes } from "@/components/ui/Paragraphes";
 import { DansLeMag } from "@/components/mag/DansLeMag";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
@@ -48,8 +49,9 @@ export default async function VigneronsPage({ params }: PageProps<"/[locale]/vig
           <div className="order-2 lg:order-1">
             <p className="text-sur-titre text-bronze">{page.surTitre ?? t("surTitre")}</p>
             <h1 className="mt-space-1 text-titre-post">{titre}</h1>
-            <p className="mt-space-2 max-w-xl text-[1.125rem] text-gris-chaud">{page.intro ?? t("intro")}</p>
-            <p className="mt-space-2 max-w-xl text-[1.125rem]">{t("bientot")}</p>
+            <div className="mt-space-2 max-w-xl">
+              <Paragraphes texte={page.intro ?? t("intro")} className="text-[1.125rem] text-gris-chaud" />
+            </div>
             <CatalogueDialog className="mt-space-3" />
             {/* Lien discret vers « Comment je travaille » : seulement une fois « Notre démarche » publiée. */}
             {demarche && (
