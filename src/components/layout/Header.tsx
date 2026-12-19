@@ -102,19 +102,20 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
 
   return (
     <MotionConfig reducedMotion="user">
-      <header ref={headerRef} className="sticky top-0 z-40 bg-creme-clair lg:top-[-200px]">
+      <header ref={headerRef} className="sticky top-0 z-40 bg-creme-clair lg:top-[-140px]">
         {/* Étage 1 (ordinateur) : le logo complet, puis les 4 terroirs écrits en entier.
             Sur mobile, en-tête compact sur une seule ligne (voir étage 2). */}
-        <div ref={logoRowRef} className="hidden h-[200px] flex-col items-center justify-center lg:flex">
-          <Link href="/" aria-label={t("homeLink")} className="block p-[19px]" tabIndex={compact ? -1 : undefined}>
+        {/* Étage 1 un peu plus compact (décembre 2026) : le haut de l'accueil tient sans défiler sur un portable. */}
+        <div ref={logoRowRef} className="hidden h-[140px] flex-col items-center justify-center lg:flex">
+          <Link href="/" aria-label={t("homeLink")} className="block px-[19px] pb-[6px] pt-[10px]" tabIndex={compact ? -1 : undefined}>
             <Image
               src={logos.sansTerroirs.src}
               alt=""
-              width={140}
-              height={133}
-              sizes="140px"
+              width={96}
+              height={91}
+              sizes="96px"
               priority
-              className="h-[133px] w-[140px]"
+              className="h-[91px] w-[96px]"
             />
           </Link>
           <nav aria-label={t("terroirBand")} className="hidden lg:block">
@@ -145,7 +146,7 @@ export function Header({ social, locales, rubriquesPubliees }: { social: Social;
             compact ? "bg-creme-clair/95 shadow-[0_6px_18px_rgba(30,30,32,0.05)] backdrop-blur-sm" : "bg-creme-clair"
           }`}
         >
-          <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-space-2 px-space-2 sm:px-space-4 2xl:max-w-[1440px]">
+          <div className="mx-auto flex h-16 max-w-7xl lg:h-14 items-center justify-between gap-space-2 px-space-2 sm:px-space-4 2xl:max-w-[1440px]">
             <div className="flex min-w-0 items-center gap-space-2">
               {/* Mobile : logo réduit (la bouteille) et le nom, toujours visibles. */}
               <Link href="/" aria-label={t("homeLink")} className="flex shrink-0 items-center gap-[10px] lg:hidden">

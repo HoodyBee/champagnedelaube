@@ -333,6 +333,7 @@ export async function getAccueil(locale: Locale) {
     degustationAccroche?: Localized;
     degustationTexte?: Localized;
     degustationImage?: SanityImg;
+    pepitesImage?: SanityImg;
     selectionTitre?: Localized;
     selectionTexte?: Localized;
     reassurance?: ArgumentRaw[];
@@ -345,7 +346,7 @@ export async function getAccueil(locale: Locale) {
       entreeParticuliers{surTitre, titre, texte, bouton, image ${IMG}},
       terroir{icone, surTitre, titre, texte, points, image ${IMG}},
       photoPleineLargeur ${IMG}, selectionTitre, selectionTexte, heroCtaDegustation, heroCtaTerroirs, pepitesTitre, pepitesIntro,
-      degustationTitre, degustationAccroche, degustationTexte, degustationImage ${IMG},
+      degustationTitre, degustationAccroche, degustationTexte, degustationImage ${IMG}, pepitesImage ${IMG},
       reassurance, seo}`,
     tags: ["accueil"],
   });
@@ -371,6 +372,7 @@ export async function getAccueil(locale: Locale) {
     degustationAccroche: L(a?.degustationAccroche, locale),
     degustationTexte: L(a?.degustationTexte, locale),
     degustationImage: toImg(a?.degustationImage, locale, 1600),
+    pepitesImage: toImg(a?.pepitesImage, locale, 1400),
     selectionTitre: L(a?.selectionTitre, locale),
     selectionTexte: L(a?.selectionTexte, locale),
     reassurance: argumentsOf(a?.reassurance, locale),

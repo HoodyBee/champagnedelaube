@@ -115,8 +115,24 @@ export function TerroirsVideo({
     router.push(url);
   };
 
+  // Consigne : sous la carte sur fond sombre ; AU-DESSUS sur fond clair (visible sans défiler),
+  // dans une pastille crème pour rester lisible sur la photo de fond.
+  const consigne = (
+    <p
+      className={`flex items-center justify-center gap-space-1 text-center text-[1rem] font-bold leading-snug sm:text-[1.0625rem] ${
+        clair ? "mx-auto mb-space-2 w-fit rounded-etiquette bg-creme-clair/90 px-space-2 py-1 text-anthracite" : "mt-space-2 text-creme"
+      }`}
+    >
+      <svg aria-hidden="true" viewBox="0 0 24 24" className={`h-5 w-5 shrink-0 ${clair ? "text-bronze" : "text-or"}`} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.9-2.5L4 15.4a1.5 1.5 0 0 1 2.3-1.9L9 16" />
+      </svg>
+      {textes.consigne}
+    </p>
+  );
+
   return (
     <div>
+      {clair && consigne}
       <div
         ref={boite}
         className={`relative aspect-[4/3] w-full ${clair ? "overflow-hidden rounded-carte bg-[#0D1929] shadow-[0_24px_60px_-18px_rgba(30,30,32,0.45)]" : "[mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,#000_2.5%,#000_97.5%,transparent),linear-gradient(to_bottom,transparent,#000_3%,#000_97%,transparent)]"}`}
@@ -185,13 +201,7 @@ export function TerroirsVideo({
           </button>
         )}
       </div>
-      {/* Consigne bien lisible : crème sur fond sombre, taille de texte courant, petite main dorée. */}
-      <p className={`mt-space-2 flex items-center justify-center gap-space-1 text-center text-[1rem] font-bold leading-snug sm:text-[1.0625rem] ${clair ? "text-anthracite" : "text-creme"}`}>
-        <svg aria-hidden="true" viewBox="0 0 24 24" className={`h-5 w-5 shrink-0 ${clair ? "text-bronze" : "text-or"}`} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-.6a6 6 0 0 1-4.9-2.5L4 15.4a1.5 1.5 0 0 1 2.3-1.9L9 16" />
-        </svg>
-        {textes.consigne}
-      </p>
+      {!clair && consigne}
     </div>
   );
 }

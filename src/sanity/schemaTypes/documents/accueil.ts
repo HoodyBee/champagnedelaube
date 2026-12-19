@@ -67,6 +67,13 @@ export const accueil = defineType({
     defineField({ name: "degustationAccroche", title: "« Dégustations privées » : accroche", type: "localeString", group: "sections" }),
     defineField({ name: "degustationTexte", title: "« Dégustations privées » : texte court", type: "localeText", group: "sections" }),
     defineField({
+      name: "pepitesImage",
+      title: "« Recevez notre sélection » : photo",
+      description: "À droite du bloc. Des bouteilles ou des verres, sans visage (loi Évin).",
+      type: "imageAvecAlt",
+      group: "sections",
+    }),
+    defineField({
       name: "degustationImage",
       title: "« Dégustations privées » : photo",
       description: "Une vraie dégustation : des personnes autour d'une table, une cuvée présentée. Pas de verres levés (loi Évin).",
