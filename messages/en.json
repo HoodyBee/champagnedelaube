@@ -300,7 +300,7 @@
       "lieu": {
         "domicile": "At home",
         "privatise": "Private venue",
-        "partenaire": "At a partner's venue",
+        "partenaire": "At the estate, with a winegrower",
         "troyes": "In Troyes",
         "aDefinir": "To be decided together"
       }
@@ -694,7 +694,7 @@
     "lieux": {
       "domicile": "At your home",
       "privatise": "In a private venue",
-      "partenaire": "At a partner's venue",
+      "partenaire": "At the estate, with a winegrower",
       "troyes": "In Troyes"
     },
     "touristesTitre": "Visiting Troyes?",

@@ -300,7 +300,7 @@
       "lieu": {
         "domicile": "À domicile",
         "privatise": "Lieu privatisé",
-        "partenaire": "Chez un partenaire",
+        "partenaire": "Au domaine, chez un vigneron",
         "troyes": "À Troyes",
         "aDefinir": "À définir ensemble"
       }
@@ -694,7 +694,7 @@
     "lieux": {
       "domicile": "À domicile",
       "privatise": "Dans un lieu privatisé",
-      "partenaire": "Chez un partenaire",
+      "partenaire": "Au domaine, chez un vigneron",
       "troyes": "À Troyes"
     },
     "touristesTitre": "De passage à Troyes ?",
