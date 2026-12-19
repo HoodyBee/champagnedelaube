@@ -14,7 +14,9 @@ import { SanityImage as Image } from "@/components/ui/SanityImage";
 import { Section } from "@/components/ui/Section";
 import { getPathname, Link } from "@/i18n/navigation";
 import { pageMetadata, SITE_URL, withSlash } from "@/i18n/metadata";
-import type { Locale } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
+import { hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
 import { terroirs } from "@/lib/brand";
 import { getRubriqueLabels, withDates } from "@/lib/mag";
 import { notreDemarchePubliee } from "@/lib/notre-demarche";
@@ -26,6 +28,7 @@ import { getReglages } from "@/sanity/queries";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
   const { locale } = (await params) as { locale: Locale };
+  if (!hasLocale(routing.locales, locale)) notFound();
   const t = await getTranslations({ locale, namespace: "home" });
   const a = await getAccueil(locale);
   return pageMetadata({ locale, href: "/", seo: a.seo, title: t("metaTitle"), description: t("metaDescription"), image: a.hero.image });
@@ -39,6 +42,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
  */
 export default async function Accueil({ params }: PageProps<"/[locale]">) {
   const { locale } = (await params) as { locale: Locale };
+  if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const t = await getTranslations("home");
   const tNav = await getTranslations("nav");
