@@ -141,6 +141,19 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
     sameAs: [reglages.instagramUrl, reglages.facebookUrl].filter(Boolean),
   };
 
+  // Texte d'ouverture : les 2 premiers paragraphes, puis la suite (placée après les boutons sur mobile).
+  const blocsIntro = (a.hero.intro ?? t("heroIntro")).split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
+  const introDebut = blocsIntro.slice(0, 2).join("\n\n");
+  const introSuite = blocsIntro.slice(2).join("\n\n");
+  // Signature : mène à « Notre démarche » quand la page est publiée.
+  const signature = demarche ? (
+    <Link href="/notre-demarche" className="hover:text-anthracite">
+      {t("heroSignature")}
+    </Link>
+  ) : (
+    t("heroSignature")
+  );
+
   return (
     <>
       {/* 1. Ouverture, sur fond clair : le texte de Julien à gauche, la carte vidéo cliquable à droite
@@ -161,19 +174,17 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
             <h1 id="accueil-titre" className="text-balance text-titre-post lg:text-[2.5rem] lg:leading-[1.12] xl:text-[2.75rem]">
               {a.hero.titre ?? t("heroTitre")}
             </h1>
+            {/* Sur ordinateur : tout le texte et la signature au-dessus des boutons.
+                Sur mobile : les 2 premiers paragraphes, puis les boutons, puis la suite (voir plus bas). */}
             <div className="mt-space-2 max-w-xl">
-              <Paragraphes texte={a.hero.intro ?? t("heroIntro")} espace="mt-space-1" className="text-[1.0625rem] leading-relaxed text-anthracite/90" />
-            </div>
-            {/* Signature : mène à « Notre démarche » quand la page est publiée. */}
-            <p className="mt-space-1 text-[1.5rem] italic text-bronze">
-              {demarche ? (
-                <Link href="/notre-demarche" className="hover:text-anthracite">
-                  {t("heroSignature")}
-                </Link>
-              ) : (
-                t("heroSignature")
+              <Paragraphes texte={introDebut} espace="mt-space-1" className="text-[1.0625rem] leading-relaxed text-anthracite/90" />
+              {introSuite && (
+                <div className="mt-space-1 hidden lg:block">
+                  <Paragraphes texte={introSuite} espace="mt-space-1" className="text-[1.0625rem] leading-relaxed text-anthracite/90" />
+                </div>
               )}
-            </p>
+            </div>
+            <p className={`mt-space-1 text-[1.5rem] italic text-bronze ${introSuite ? "hidden lg:block" : ""}`}>{signature}</p>
             <div className="mt-space-3 flex flex-col gap-space-1 sm:flex-row sm:flex-wrap">
               <ButtonLink href={{ pathname: nav.particuliers[0].href, hash: "organiser" }}>{a.heroCtaDegustation ?? t("heroCtaDegustation")}</ButtonLink>
               {demarche && (
@@ -182,6 +193,12 @@ export default async function Accueil({ params }: PageProps<"/[locale]">) {
                 </ButtonLink>
               )}
             </div>
+            {introSuite && (
+              <div className="mt-space-3 max-w-xl border-t border-or/30 pt-space-3 lg:hidden">
+                <Paragraphes texte={introSuite} espace="mt-space-1" className="text-[1.0625rem] leading-relaxed text-anthracite/90" />
+                <p className="mt-space-1 text-[1.5rem] italic text-bronze">{signature}</p>
+              </div>
+            )}
           </div>
           <div>
             <TerroirsVideo
