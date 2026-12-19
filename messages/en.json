@@ -24,7 +24,7 @@
     "entreprises": "Companies",
     "particuliers": "Private clients",
     "mariage": "Your Special Occasions",
-    "mag": "The Champagne Mag",
+    "mag": "Tips & Discoveries",
     "menu": "Menu",
     "proEntreprises": "Trade & Business",
     "terroirHubLink": "The Aube terroirs",
@@ -173,7 +173,7 @@
     "pepitesSurTitre": "Our current selection",
     "pepitesTitre": "Receive our selection",
     "pepitesIntro": "Do you love champagnes of character, discoveries and the stories of winemakers?\n\nTell us what you are looking for. We will suggest a selection of cuvées from independent estates in the Aube, with a little information to help you get to know them.\n\nWe then put you directly in touch with the estates concerned, so you can discover their cuvées and, if you wish, order from them.\n\nOur role: to guide your discoveries and introduce you to winemakers who are well worth the detour.",
-    "portraitsSurTitre": "The Champagne Mag",
+    "portraitsSurTitre": "Tips & Discoveries",
     "portraitsTitre": "Encounters and winemaker portraits",
     "portraitsIntro": "The people who make Aube champagne, in their vines and their cellars.",
     "degustTitre": "Private tastings",
@@ -191,10 +191,10 @@
     "entCarteTitre": "Companies & works councils",
     "entCarteTexte": "Gift boxes put together with Aube winemakers, and tastings for your teams and clients.",
     "entCarteCta": "Discover the business offer",
-    "magSurTitre": "The Champagne Mag",
+    "magSurTitre": "Tips & Discoveries",
     "magTitre": "Stories of winemakers, terroirs and pairings",
     "magIntro": "Portraits, grape varieties, food pairings, discoveries: Aube champagne told by the people who make it.",
-    "magCta": "Read The Champagne Mag",
+    "magCta": "All our tips & discoveries",
     "finalTitre": "A question, a project?",
     "finalTexte": "A tasting, a wine list, gift boxes for your teams: write to us and we will get back to you very soon.",
     "finalCta": "Write to us",
@@ -764,10 +764,10 @@
     "formTexte": "Tell us about your project: we will get back to you very soon with suggestions."
   },
   "mag": {
-    "metaTitle": "The Champagne Mag: Aube winemakers, terroirs and pairings | Champagne de l'Aube",
+    "metaTitle": "Tips & Discoveries: Aube winemakers, terroirs and pairings",
     "metaDescription": "All about champagne, food and champagne pairings, and portraits of winemakers from the Côte des Bar, Les Riceys, Montgueux and Villenauxe-la-Grande.",
     "surTitre": "Portraits, terroirs, pairings",
-    "h1": "The Champagne Mag",
+    "h1": "Tips & Discoveries",
     "intro": "Winemakers, villages, grape varieties and pairings: the stories we bring back from the field, from Montgueux to Les Riceys.",
     "filtres": "Filter by section",
     "tous": "All",
@@ -776,10 +776,10 @@
     "vide": "The first articles are coming very soon.",
     "lire": "Read the article",
     "voirRubrique": "The whole section",
-    "retour": "All Le Mag articles",
+    "retour": "All our tips & discoveries",
     "vignerons": "The winemakers in this article",
     "lies": "Related articles",
-    "vigneronMag": "Featured in Le Mag",
+    "vigneronMag": "Featured in Tips & Discoveries",
     "rubriques": {
       "actualites": "News",
       "accords": "Food & champagne pairing",
@@ -788,7 +788,7 @@
       "autresHorizons": "Further afield",
       "champagneArt": "Champagne & art"
     },
-    "autresRubriques": "Other sections of the Mag",
+    "autresRubriques": "Other sections",
     "rubriquesIntro": {
       "actualites": "Vineyard events, the wine and food calendar, news from our winemakers.",
       "accords": "Recipes and food & champagne pairings, from starter to dessert, with cuvées from Aube winemakers.",
@@ -800,7 +800,7 @@
     "tousLesArticles": "All articles",
     "dansLeMag": "Further reading",
     "plusLoin": "Keep exploring",
-    "rubriquesNav": "Sections of the Mag",
+    "rubriquesNav": "Sections",
     "tousArticlesRubrique": "All « {rubrique} » articles",
     "lienDegustations": "Our private tastings of winemakers' champagnes, in Troyes or at your home",
     "lienSelection": "Our current selection: the Aube winemakers we follow",
@@ -815,8 +815,8 @@
     },
     "rubriquesMeta": {
       "actualites": {
-        "title": "News from the Champagne Mag: winemakers and events",
-        "description": "News from the Champagne Mag: vineyard events, the calendar of wine and food days, and the latest news from our independent winemakers in the Aube."
+        "title": "News: winemakers, events and calendar",
+        "description": "News from Tips & Discoveries: vineyard events, the calendar of wine and food days, and the latest news from our independent winemakers in the Aube."
       }
     },
     "encartMarketing": {
@@ -827,10 +827,10 @@
     "etiquette": "Theme",
     "etiquettesArticle": "Article themes",
     "tousArticlesEtiquette": "All “{etiquette}” articles",
-    "etiquettesNav": "Mag themes",
+    "etiquettesNav": "Themes",
     "themesMeta": {
       "champagne-art": {
-        "title": "Champagne & art: music, film and culture | The Mag",
+        "title": "Champagne & art: music, film and culture",
         "description": "Champagne in music, film, art and culture: when the bubbles take the stage, the screen or the museum. All our articles on champagne and the arts, in one place."
       }
     }
@@ -993,7 +993,7 @@
     "pdfTexte": "The full calendar, to print or share with your team. Enter your e-mail: we send it to you and the download starts straight away.",
     "pdfBouton": "Get the PDF",
     "pdfTelecharger": "Download the calendar (PDF)",
-    "pdfSurTitre": "The Champagne Mag · Champagne de l'Aube",
+    "pdfSurTitre": "Tips & Discoveries · Champagne de l'Aube",
     "pdfDocTitre": "The {annee} wine and food calendar",
     "pdfIntro": "Grape, food and spirits days, major events and our own events: the editorial calendar to plan your posts and events. Dates checked; « to be confirmed » when the organiser has not announced them yet."
   },
@@ -1102,7 +1102,7 @@
       "montgueux": "Montgueux, chardonnay on the doorstep of Troyes",
       "cdb": "The Côte des Bar, pinot noir country",
       "cepages": "The grapes of the Champagne appellation",
-      "mag": "Le Mag du Champagne",
+      "mag": "Tips & Discoveries",
       "degustations": "Our private tastings"
     },
     "legendeVignes": "Côte des Bar vineyards, in Colombé-le-Sec",
@@ -1132,7 +1132,7 @@
     "accueil": "Back to the home page",
     "terroirs": "The Aube terroirs",
     "degustations": "Private tastings",
-    "mag": "The Champagne Mag",
+    "mag": "Tips & Discoveries",
     "contact": "Looking for something specific? Write to us."
   },
   "espaceProPage": {

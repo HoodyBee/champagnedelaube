@@ -24,7 +24,7 @@
     "entreprises": "Entreprises & CSE",
     "particuliers": "Particuliers",
     "mariage": "Vos Grands Événements",
-    "mag": "Le Mag du Champagne",
+    "mag": "Conseils & découvertes",
     "menu": "Menu",
     "proEntreprises": "Espace Pro & Entreprises",
     "terroirHubLink": "Les terroirs de l'Aube",
@@ -173,7 +173,7 @@
     "pepitesSurTitre": "Notre sélection du moment",
     "pepitesTitre": "Recevez notre sélection",
     "pepitesIntro": "Vous aimez les champagnes de caractère, les découvertes et les belles histoires de vignerons ?\n\nParlez-nous de vos envies. Nous vous proposons une sélection de cuvées issues de domaines indépendants de l'Aube, accompagnée de quelques informations pour mieux les connaître.\n\nNous vous mettons ensuite directement en relation avec les domaines concernés pour découvrir leurs cuvées et, si vous le souhaitez, passer commande auprès d'eux.\n\nNotre rôle : vous guider dans vos découvertes et vous faire connaître des vignerons qui méritent le détour.",
-    "portraitsSurTitre": "Le Mag du Champagne",
+    "portraitsSurTitre": "Conseils & découvertes",
     "portraitsTitre": "Rencontres et portraits de vignerons",
     "portraitsIntro": "Ceux qui font le champagne de l'Aube, dans leurs vignes et dans leurs caves.",
     "degustTitre": "Dégustations privées",
@@ -191,10 +191,10 @@
     "entCarteTitre": "Entreprises & CSE",
     "entCarteTexte": "Des coffrets composés avec des vignerons de l'Aube et des dégustations pour vos équipes et vos clients.",
     "entCarteCta": "Découvrir l'offre entreprises",
-    "magSurTitre": "Le Mag du Champagne",
+    "magSurTitre": "Conseils & découvertes",
     "magTitre": "Histoires de vignerons, de terroirs et d'accords",
     "magIntro": "Portraits, cépages, accords mets et champagnes, découvertes : le champagne de l'Aube raconté par ceux qui le font.",
-    "magCta": "Lire Le Mag du Champagne",
+    "magCta": "Tous nos conseils & découvertes",
     "finalTitre": "Une question, un projet ?",
     "finalTexte": "Une dégustation, une carte des vins, des coffrets pour vos équipes : écrivez-nous, nous revenons vers vous très vite.",
     "finalCta": "Nous écrire",
@@ -764,10 +764,10 @@
     "formTexte": "Racontez-nous votre projet : nous revenons vers vous très vite avec des propositions."
   },
   "mag": {
-    "metaTitle": "Le Mag du Champagne : vignerons, terroirs et accords",
+    "metaTitle": "Conseils & découvertes : vignerons, terroirs et accords",
     "metaDescription": "Tout savoir sur le champagne, accords mets & champagne et portraits de vignerons de la Côte des Bar, des Riceys, de Montgueux et de Villenauxe-la-Grande.",
     "surTitre": "Portraits, terroirs, accords",
-    "h1": "Le Mag du Champagne",
+    "h1": "Conseils & découvertes",
     "intro": "Des vignerons, des villages, des cépages et des accords : les histoires que nous rapportons du terrain, de Montgueux aux Riceys.",
     "filtres": "Filtrer par rubrique",
     "tous": "Tout",
@@ -776,10 +776,10 @@
     "vide": "Les premiers articles arrivent très bientôt.",
     "lire": "Lire l'article",
     "voirRubrique": "Toute la rubrique",
-    "retour": "Tous les articles du Mag",
+    "retour": "Tous nos conseils & découvertes",
     "vignerons": "Les vignerons de cet article",
     "lies": "Articles liés",
-    "vigneronMag": "Ils en parlent dans Le Mag",
+    "vigneronMag": "Ils en parlent dans Conseils & découvertes",
     "rubriques": {
       "actualites": "Actu",
       "accords": "Accords mets & champagne",
@@ -788,7 +788,7 @@
       "autresHorizons": "Autres horizons",
       "champagneArt": "Champagne & art"
     },
-    "autresRubriques": "Les autres rubriques du Mag",
+    "autresRubriques": "Les autres rubriques",
     "rubriquesIntro": {
       "actualites": "Rendez-vous du vignoble, calendrier des journées du vin et de la gastronomie, nouvelles de nos vignerons.",
       "accords": "Recettes et accords mets & champagne, de l'entrée au dessert, avec les cuvées de vignerons de l'Aube.",
@@ -800,7 +800,7 @@
     "tousLesArticles": "Tous les articles",
     "dansLeMag": "Pour aller plus loin",
     "plusLoin": "Continuer la découverte",
-    "rubriquesNav": "Les rubriques du Mag",
+    "rubriquesNav": "Les rubriques",
     "tousArticlesRubrique": "Tous les articles « {rubrique} »",
     "lienDegustations": "Nos dégustations privées de champagnes de vignerons, à Troyes ou chez vous",
     "lienSelection": "Notre sélection du moment : les vignerons de l'Aube que nous suivons",
@@ -815,8 +815,8 @@
     },
     "rubriquesMeta": {
       "actualites": {
-        "title": "Actualités du Mag : vignerons, rendez-vous et calendrier",
-        "description": "Les actualités du Mag du Champagne : rendez-vous du vignoble, calendrier des journées du vin et de la gastronomie, et nouvelles de nos vignerons de l'Aube."
+        "title": "Actualités : vignerons, rendez-vous et calendrier",
+        "description": "Les actualités de Conseils & découvertes : rendez-vous du vignoble, calendrier des journées du vin et de la gastronomie, et nouvelles de nos vignerons de l'Aube."
       }
     },
     "encartMarketing": {
@@ -827,10 +827,10 @@
     "etiquette": "Thème",
     "etiquettesArticle": "Thèmes de l'article",
     "tousArticlesEtiquette": "Tous les articles du thème « {etiquette} »",
-    "etiquettesNav": "Les thèmes du Mag",
+    "etiquettesNav": "Les thèmes",
     "themesMeta": {
       "champagne-art": {
-        "title": "Champagne & art : musique, cinéma et culture | Le Mag",
+        "title": "Champagne & art : musique, cinéma et culture",
         "description": "Le champagne dans la musique, le cinéma, l'art et la culture : quand les bulles s'invitent sur scène, à l'écran ou au musée. Tous nos articles sur le sujet."
       }
     }
@@ -993,7 +993,7 @@
     "pdfTexte": "Le marronnier complet, à imprimer ou à partager avec votre équipe. Indiquez votre e-mail, nous vous l'envoyons et le téléchargement démarre tout de suite.",
     "pdfBouton": "Recevoir le PDF",
     "pdfTelecharger": "Télécharger le calendrier (PDF)",
-    "pdfSurTitre": "Le Mag du Champagne · Champagne de l'Aube",
+    "pdfSurTitre": "Conseils & découvertes · Champagne de l'Aube",
     "pdfDocTitre": "Le marronnier {annee} du vin et de la gastronomie",
     "pdfIntro": "Journées des cépages, de la gastronomie et des spiritueux, grands rendez-vous et nos événements : le calendrier éditorial pour préparer vos publications et vos animations. Dates vérifiées ; « à confirmer » quand l'organisateur ne les a pas encore annoncées."
   },
@@ -1102,7 +1102,7 @@
       "montgueux": "Montgueux, le chardonnay aux portes de Troyes",
       "cdb": "La Côte des Bar, terre de pinot noir",
       "cepages": "Les cépages de l'appellation Champagne",
-      "mag": "Le Mag du Champagne",
+      "mag": "Conseils & découvertes",
       "degustations": "Nos dégustations privées"
     },
     "legendeVignes": "Vignes de la Côte des Bar, à Colombé-le-Sec",
@@ -1132,7 +1132,7 @@
     "accueil": "Retour à l'accueil",
     "terroirs": "Les terroirs de l'Aube",
     "degustations": "Dégustations privées",
-    "mag": "Le Mag du Champagne",
+    "mag": "Conseils & découvertes",
     "contact": "Vous cherchiez quelque chose de précis ? Écrivez-nous."
   },
   "espaceProPage": {
