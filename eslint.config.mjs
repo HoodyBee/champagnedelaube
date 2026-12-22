@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // L'application de quiz (Vite) a sa propre configuration : voir quiz/README.md.
+    "quiz/**",
   ]),
 ]);
 
