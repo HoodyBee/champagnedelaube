@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+/* Palette imposée par le cahier des charges. */
+@theme {
+  --color-ivoire: #F5F0E7;
+  --color-noir: #211F1C;
+  --color-or: #B99A62;
+  --color-beige: #E7DDCC;
+  --color-blanc: #FFFFFF;
+  /* Teintes dérivées de la palette, pour les fonds et filets. */
+  --color-or-pale: #EFE6D4;
+  --color-noir-doux: #4A4640;
+  /* Couleurs des quatre réponses (sobres, sans fluo). */
+  --color-reponse-a: #211F1C;
+  --color-reponse-b: #B99A62;
+  --color-reponse-c: #6B2C36;
+  --color-reponse-d: #2E4A3F;
+
+  --font-titre: "Vollkorn", Georgia, serif;
+  --font-texte: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-bouton: 8px;
+  --radius-carte: 12px;
+}
+
+@layer base {
+  html {
+    background: var(--color-ivoire);
+    color: var(--color-noir);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-family: var(--font-texte);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-titre);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-or);
+    outline-offset: 3px;
+  }
+}
+
+/* Apparitions discrètes : les écrans glissent légèrement en fondu. */
+@keyframes apparition {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes lueur {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(185, 154, 98, 0); }
+  50% { box-shadow: 0 0 28px 4px rgba(185, 154, 98, 0.45); }
+}
+@keyframes pulsation {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+.apparition { animation: apparition 600ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.lueur-or { animation: lueur 2.2s ease-in-out 1; }
+.pulsation { animation: pulsation 1.6s ease-in-out infinite; }
+
+/* Le cahier des charges demande des transitions soignées, mais respectueuses des préférences d'accessibilité. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
