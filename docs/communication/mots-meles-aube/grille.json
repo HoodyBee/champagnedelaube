@@ -1,24 +1,26 @@
 {
- "size": 11,
- "seed": 7,
+ "size": 13,
+ "seed": 36982,
  "grid": [
-  "BCNPNRCHCRN",
-  "BSDICAHECUA",
-  "USBNOTSEHPR",
-  "SMBOTAHVAIB",
-  "RBRTEFEURNA",
-  "EJNBAIECDON",
-  "IRDLUASJOTE",
-  "NERAXVFDNNS",
-  "USSNUGLDNOR",
-  "EOWCADOSAIC",
-  "MRSBBRUTYRT"
+  "TYPYEUBUKGZJD",
+  "MLCIARATAFIAE",
+  "TDHSNRTLCYBPM",
+  "IMALAOBYFRMTI",
+  "SERPCNTAZOZAS",
+  "OUDPOFSBNSPIE",
+  "DNOHTBPALEPWC",
+  "AINNERCQLASSX",
+  "NENSAMDUTCNTX",
+  "MRAVUKAFVHOCZ",
+  "TTYZXWQKKEUOM",
+  "EXTRABRUTMEEL",
+  "ZMQWPINOTNOIR"
  ],
  "solution": {
   "CHARDONNAY": {
    "start": [
     1,
-    8
+    2
    ],
    "dir": [
     1,
@@ -28,47 +30,77 @@
   "PINOTBLANC": {
    "start": [
     0,
+    2
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "SANSALCOOL": {
+   "start": [
+    2,
     3
    ],
    "dir": [
     1,
-    0
+    1
    ]
   },
   "PINOTNOIR": {
    "start": [
-    2,
-    9
+    12,
+    4
    ],
    "dir": [
-    1,
+    0,
+    1
+   ]
+  },
+  "EXTRABRUT": {
+   "start": [
+    11,
     0
+   ],
+   "dir": [
+    0,
+    1
    ]
   },
   "MEUNIER": {
    "start": [
-    10,
-    0
+    3,
+    1
    ],
    "dir": [
-    -1,
+    1,
     0
    ]
   },
   "RATAFIA": {
    "start": [
-    0,
+    1,
     5
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "COTEAUX": {
+   "start": [
+    4,
+    4
    ],
    "dir": [
     1,
     0
    ]
   },
-  "COTEAUX": {
+  "DEMISEC": {
    "start": [
-    1,
-    4
+    0,
+    12
    ],
    "dir": [
     1,
@@ -78,37 +110,37 @@
   "ARBANE": {
    "start": [
     1,
-    10
+    4
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "CUVEE": {
+   "start": [
+    7,
+    6
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "ROSE": {
+   "start": [
+    3,
+    9
    ],
    "dir": [
     1,
     0
    ]
   },
-  "CUVEE": {
-   "start": [
-    5,
-    7
-   ],
-   "dir": [
-    -1,
-    0
-   ]
-  },
-  "ROSE": {
-   "start": [
-    10,
-    1
-   ],
-   "dir": [
-    -1,
-    0
-   ]
-  },
   "BRUT": {
    "start": [
-    10,
-    4
+    11,
+    5
    ],
    "dir": [
     0,
@@ -117,17 +149,17 @@
   },
   "SODA": {
    "start": [
-    9,
-    7
+    4,
+    0
    ],
    "dir": [
-    0,
-    -1
+    1,
+    0
    ]
   },
   "EAU": {
    "start": [
-    4,
+    7,
     4
    ],
    "dir": [
