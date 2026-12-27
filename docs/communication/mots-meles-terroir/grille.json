@@ -1,0 +1,110 @@
+{
+ "size": 12,
+ "seed": 2,
+ "grid": [
+  "VJITGTBSVFNU",
+  "MMONTGUEUXZX",
+  "QVLROQIBALOK",
+  "LMINESSOYESQ",
+  "CEFLRCOTEAUX",
+  "AFSHLCHAFKFE",
+  "DQERQEALQVRF",
+  "OOZSINNVIGNE",
+  "LXQYTCLAEZSL",
+  "ELOFYAEMUWXO",
+  "UQHPIPCYQXQZ",
+  "LVOOLSXRSXEO"
+ ],
+ "solution": {
+  "VILLENAUXE": {
+   "start": [
+    2,
+    1
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "LESRICEYS": {
+   "start": [
+    3,
+    0
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "MONTGUEUX": {
+   "start": [
+    1,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ESSOYES": {
+   "start": [
+    3,
+    4
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "COTEAUX": {
+   "start": [
+    4,
+    5
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "CADOLE": {
+   "start": [
+    4,
+    0
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "VIGNE": {
+   "start": [
+    7,
+    7
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ESTAC": {
+   "start": [
+    6,
+    2
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "CAVE": {
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  }
+ }
+}
