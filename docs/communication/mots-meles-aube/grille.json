@@ -1,0 +1,139 @@
+{
+ "size": 11,
+ "seed": 7,
+ "grid": [
+  "BCNPNRCHCRN",
+  "BSDICAHECUA",
+  "USBNOTSEHPR",
+  "SMBOTAHVAIB",
+  "RBRTEFEURNA",
+  "EJNBAIECDON",
+  "IRDLUASJOTE",
+  "NERAXVFDNNS",
+  "USSNUGLDNOR",
+  "EOWCADOSAIC",
+  "MRSBBRUTYRT"
+ ],
+ "solution": {
+  "CHARDONNAY": {
+   "start": [
+    1,
+    8
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "PINOTBLANC": {
+   "start": [
+    0,
+    3
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "PINOTNOIR": {
+   "start": [
+    2,
+    9
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "MEUNIER": {
+   "start": [
+    10,
+    0
+   ],
+   "dir": [
+    -1,
+    0
+   ]
+  },
+  "RATAFIA": {
+   "start": [
+    0,
+    5
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "COTEAUX": {
+   "start": [
+    1,
+    4
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "ARBANE": {
+   "start": [
+    1,
+    10
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "CUVEE": {
+   "start": [
+    5,
+    7
+   ],
+   "dir": [
+    -1,
+    0
+   ]
+  },
+  "ROSE": {
+   "start": [
+    10,
+    1
+   ],
+   "dir": [
+    -1,
+    0
+   ]
+  },
+  "BRUT": {
+   "start": [
+    10,
+    4
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "SODA": {
+   "start": [
+    9,
+    7
+   ],
+   "dir": [
+    0,
+    -1
+   ]
+  },
+  "EAU": {
+   "start": [
+    4,
+    4
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  }
+ }
+}
