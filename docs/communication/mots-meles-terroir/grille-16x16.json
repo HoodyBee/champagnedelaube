@@ -1,0 +1,194 @@
+{
+ "size": 16,
+ "seed": 14,
+ "grid": [
+  "YDIHKLZILZUUQEFR",
+  "VRVIFAUCDTKABCIG",
+  "ROUTEDUCHAMPAGNE",
+  "LVBEEMMSOTDURVDS",
+  "EIASLSUUTLFDSXPC",
+  "SLRQVLSGIROTUGPO",
+  "RLSZJQEOIDODRCCT",
+  "IEUCAVEDYIIYSDOE",
+  "CNRCADOLEEAFEXTD",
+  "EAANESTACSSDISEE",
+  "YUUVQSCNPVCFNRAS",
+  "SXBMOJPONNTHEDUB",
+  "IEEMONTGUEUXAPXA",
+  "MHVIGNESOTPCSTER",
+  "PWSTADEDELAUBESI",
+  "MUSEEDUVITRAILSO"
+ ],
+ "solution": {
+  "ROUTEDUCHAMPAGNE": {
+   "start": [
+    2,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "MUSEEDUVITRAIL": {
+   "start": [
+    15,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "RUELLEDESCHATS": {
+   "start": [
+    1,
+    1
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "STADEDELAUBE": {
+   "start": [
+    14,
+    2
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "BARSURSEINE": {
+   "start": [
+    1,
+    12
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "VILLENAUXE": {
+   "start": [
+    3,
+    1
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "COTEDESBAR": {
+   "start": [
+    4,
+    15
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "BARSURAUBE": {
+   "start": [
+    3,
+    2
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "LESRICEYS": {
+   "start": [
+    3,
+    0
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "MONTGUEUX": {
+   "start": [
+    12,
+    3
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ESSOYES": {
+   "start": [
+    3,
+    4
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "COTEAUX": {
+   "start": [
+    6,
+    14
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "CADOLE": {
+   "start": [
+    8,
+    3
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "VIGNES": {
+   "start": [
+    13,
+    2
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "TROYES": {
+   "start": [
+    4,
+    8
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "ESTAC": {
+   "start": [
+    9,
+    4
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "CAVE": {
+   "start": [
+    7,
+    3
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  }
+ }
+}
