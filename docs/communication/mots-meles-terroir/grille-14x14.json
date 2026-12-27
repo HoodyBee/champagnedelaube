@@ -1,0 +1,172 @@
+{
+ "size": 14,
+ "seed": 59,
+ "grid": [
+  "CADOLEJYFXSKVF",
+  "QCOTEDESBARDDL",
+  "RUELLEDESCHATS",
+  "UMONTGUEUXBKJC",
+  "MUSEEDUVITRAIL",
+  "BGXBARSURAUBEC",
+  "STCIJCVSXUTDKS",
+  "EESTACVMACYCOJ",
+  "TRSQVILLENAUXE",
+  "RLESRICEYSHVKQ",
+  "OVMXOJTVIGNEEW",
+  "YEYBUYTCOTEAUX",
+  "EMTOQLEVWXILER",
+  "SBARSURSEINEEP"
+ ],
+ "solution": {
+  "MUSEEDUVITRAIL": {
+   "start": [
+    4,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "RUELLEDESCHATS": {
+   "start": [
+    2,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "BARSURSEINE": {
+   "start": [
+    13,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "VILLENAUXE": {
+   "start": [
+    8,
+    4
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "COTEDESBAR": {
+   "start": [
+    1,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "BARSURAUBE": {
+   "start": [
+    5,
+    3
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "LESRICEYS": {
+   "start": [
+    9,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "MONTGUEUX": {
+   "start": [
+    3,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ESSOYES": {
+   "start": [
+    7,
+    1
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "COTEAUX": {
+   "start": [
+    11,
+    7
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "CADOLE": {
+   "start": [
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "TROYES": {
+   "start": [
+    8,
+    0
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "VIGNE": {
+   "start": [
+    10,
+    7
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ESTAC": {
+   "start": [
+    7,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "CAVE": {
+   "start": [
+    7,
+    9
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  }
+ }
+}
