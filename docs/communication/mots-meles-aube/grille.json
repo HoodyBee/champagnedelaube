@@ -1,49 +1,79 @@
 {
  "size": 13,
- "seed": 36982,
+ "seed": 80,
  "grid": [
-  "TYPYEUBUKGZJD",
-  "MLCIARATAFIAE",
-  "TDHSNRTLCYBPM",
-  "IMALAOBYFRMTI",
-  "SERPCNTAZOZAS",
-  "OUDPOFSBNSPIE",
-  "DNOHTBPALEPWC",
-  "AINNERCQLASSX",
-  "NENSAMDUTCNTX",
-  "MRAVUKAFVHOCZ",
-  "TTYZXWQKKEUOM",
-  "EXTRABRUTMEEL",
-  "ZMQWPINOTNOIR"
+  "MEUNIERCUVEEF",
+  "ARBANEDEMISEC",
+  "RQEXTRABRUTSA",
+  "OPINOTGRISEOT",
+  "SEFHLCOTEAUXL",
+  "ESFPINOTBLANC",
+  "PETITMESLIERU",
+  "GICHARDONNAYI",
+  "BLANCDEBLANCS",
+  "CKDSANSALCOOL",
+  "VBLANCDENOIRS",
+  "AXRATAFIASODA",
+  "AEQJPINOTNOIR"
  ],
  "solution": {
+  "BLANCDEBLANCS": {
+   "start": [
+    8,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "PETITMESLIER": {
+   "start": [
+    6,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "BLANCDENOIRS": {
+   "start": [
+    10,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
   "CHARDONNAY": {
    "start": [
-    1,
+    7,
     2
    ],
    "dir": [
-    1,
-    0
+    0,
+    1
    ]
   },
   "PINOTBLANC": {
    "start": [
-    0,
-    2
+    5,
+    3
    ],
    "dir": [
-    1,
+    0,
     1
    ]
   },
   "SANSALCOOL": {
    "start": [
-    2,
+    9,
     3
    ],
    "dir": [
-    1,
+    0,
     1
    ]
   },
@@ -59,8 +89,18 @@
   },
   "EXTRABRUT": {
    "start": [
-    11,
-    0
+    2,
+    2
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "PINOTGRIS": {
+   "start": [
+    3,
+    1
    ],
    "dir": [
     0,
@@ -69,18 +109,18 @@
   },
   "MEUNIER": {
    "start": [
-    3,
-    1
+    0,
+    0
    ],
    "dir": [
-    1,
-    0
+    0,
+    1
    ]
   },
   "RATAFIA": {
    "start": [
-    1,
-    5
+    11,
+    2
    ],
    "dir": [
     0,
@@ -90,47 +130,47 @@
   "COTEAUX": {
    "start": [
     4,
-    4
+    5
    ],
    "dir": [
-    1,
-    0
+    0,
+    1
    ]
   },
   "DEMISEC": {
    "start": [
-    0,
-    12
+    1,
+    6
    ],
    "dir": [
-    1,
-    0
+    0,
+    1
    ]
   },
   "ARBANE": {
    "start": [
     1,
-    4
+    0
    ],
    "dir": [
-    1,
+    0,
     1
    ]
   },
   "CUVEE": {
    "start": [
-    7,
-    6
+    0,
+    7
    ],
    "dir": [
-    1,
+    0,
     1
    ]
   },
   "ROSE": {
    "start": [
-    3,
-    9
+    2,
+    0
    ],
    "dir": [
     1,
@@ -139,8 +179,8 @@
   },
   "BRUT": {
    "start": [
-    11,
-    5
+    2,
+    7
    ],
    "dir": [
     0,
@@ -149,22 +189,22 @@
   },
   "SODA": {
    "start": [
-    4,
-    0
+    11,
+    9
    ],
    "dir": [
-    1,
-    0
+    0,
+    1
    ]
   },
   "EAU": {
    "start": [
-    7,
-    4
+    4,
+    8
    ],
    "dir": [
-    1,
-    0
+    0,
+    1
    ]
   }
  }
