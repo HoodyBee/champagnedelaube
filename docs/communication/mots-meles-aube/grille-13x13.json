@@ -2,19 +2,19 @@
  "size": 13,
  "seed": 1,
  "grid": [
-  "TYCHARDONNAYY",
-  "BASANSALCOOLW",
-  "OLIPINOTBLANC",
-  "XZAHPINOTGRIS",
+  "MNCHARDONNAYT",
+  "BYSANSALCOOLY",
+  "ALWPINOTBLANC",
+  "OIAXPINOTGRIS",
   "BLANCDEBLANCS",
-  "SDKACCOTEAUXM",
-  "CUVEEDEMISECE",
-  "AASODAEUROSEU",
-  "RARBANENAMVGN",
-  "NRATAFIAOXAQI",
+  "SODACDARBANEM",
+  "ZHSDKDEAAAURE",
+  "RAMVGNEMXAQOU",
+  "COTEAUXNIHYSN",
+  "RATAFIAOOSPEI",
   "PETITMESLIERE",
-  "HEXTRABRUTRYR",
-  "PINOTNOIROPSR"
+  "REXTRABRUTRCR",
+  "PINOTNOIRHLSH"
  ],
  "solution": {
   "BLANCDEBLANCS": {
@@ -117,20 +117,10 @@
     0
    ]
   },
-  "RATAFIA": {
-   "start": [
-    9,
-    1
-   ],
-   "dir": [
-    0,
-    1
-   ]
-  },
   "COTEAUX": {
    "start": [
-    5,
-    5
+    8,
+    0
    ],
    "dir": [
     0,
@@ -139,8 +129,18 @@
   },
   "DEMISEC": {
    "start": [
-    6,
+    5,
     5
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "RATAFIA": {
+   "start": [
+    9,
+    0
    ],
    "dir": [
     0,
@@ -149,18 +149,8 @@
   },
   "ARBANE": {
    "start": [
-    8,
-    1
-   ],
-   "dir": [
-    0,
-    1
-   ]
-  },
-  "CUVEE": {
-   "start": [
-    6,
-    0
+    5,
+    6
    ],
    "dir": [
     0,
@@ -169,18 +159,18 @@
   },
   "ROSE": {
    "start": [
-    7,
-    8
+    6,
+    11
    ],
    "dir": [
-    0,
-    1
+    1,
+    0
    ]
   },
   "SODA": {
    "start": [
-    7,
-    2
+    5,
+    0
    ],
    "dir": [
     0,
