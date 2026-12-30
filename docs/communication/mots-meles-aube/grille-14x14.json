@@ -2,45 +2,45 @@
  "size": 14,
  "seed": 1,
  "grid": [
-  "SODAMNRATAFIAP",
-  "TBLANCDENOIRSI",
-  "YYPINOTBLANCAN",
-  "WOARBANEIXZHSO",
-  "BLANCDEBLANCST",
-  "DKAAAURAMVGNXN",
-  "AQHCOTEAUXYOPO",
-  "RHLHDEMISECVRI",
-  "HYCHARDONNAYOR",
-  "OJAEXTRABRUTSN",
-  "RSANSALCOOLUED",
-  "FUXJDPINOTGRIS",
-  "XKXWQNMEUNIERQ",
-  "PETITMESLIERVG"
+  "BASMCOTEAUXVAG",
+  "NLXAERATAFIARD",
+  "PPACNXROSEAQBE",
+  "EIMNHSTHYOPRAM",
+  "TNHECAARLHVHNI",
+  "IOYOUDRLAJANES",
+  "TTRUDNEDCBFUXE",
+  "MGJDXKIBOORXWC",
+  "ERQNQVGELNOUJJ",
+  "SISPQMSBRANLTS",
+  "LSPHXZMNVFNALO",
+  "IPINOTNOIRRCYD",
+  "EWPINOTBLANCSA",
+  "RBLANCDENOIRSY"
  ],
  "solution": {
   "BLANCDEBLANCS": {
    "start": [
-    4,
+    0,
     0
    ],
    "dir": [
-    0,
+    1,
     1
    ]
   },
   "PETITMESLIER": {
    "start": [
-    13,
+    2,
     0
    ],
    "dir": [
-    0,
-    1
+    1,
+    0
    ]
   },
   "BLANCDENOIRS": {
    "start": [
-    1,
+    13,
     1
    ],
    "dir": [
@@ -50,17 +50,17 @@
   },
   "CHARDONNAY": {
    "start": [
-    8,
-    2
+    2,
+    3
    ],
    "dir": [
-    0,
+    1,
     1
    ]
   },
   "PINOTBLANC": {
    "start": [
-    2,
+    12,
     2
    ],
    "dir": [
@@ -70,7 +70,17 @@
   },
   "SANSALCOOL": {
    "start": [
-    10,
+    0,
+    2
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "PINOTNOIR": {
+   "start": [
+    11,
     1
    ],
    "dir": [
@@ -78,50 +88,40 @@
     1
    ]
   },
-  "PINOTNOIR": {
+  "EXTRABRUT": {
    "start": [
-    0,
-    13
+    1,
+    4
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "PINOTGRIS": {
+   "start": [
+    2,
+    1
    ],
    "dir": [
     1,
     0
    ]
   },
-  "EXTRABRUT": {
-   "start": [
-    9,
-    3
-   ],
-   "dir": [
-    0,
-    1
-   ]
-  },
-  "PINOTGRIS": {
-   "start": [
-    11,
-    5
-   ],
-   "dir": [
-    0,
-    1
-   ]
-  },
   "MEUNIER": {
    "start": [
-    12,
-    6
+    3,
+    2
    ],
    "dir": [
-    0,
+    1,
     1
    ]
   },
   "COTEAUX": {
    "start": [
-    6,
-    3
+    0,
+    4
    ],
    "dir": [
     0,
@@ -130,18 +130,18 @@
   },
   "DEMISEC": {
    "start": [
-    7,
-    4
+    1,
+    13
    ],
    "dir": [
-    0,
-    1
+    1,
+    0
    ]
   },
   "RATAFIA": {
    "start": [
-    0,
-    6
+    1,
+    5
    ],
    "dir": [
     0,
@@ -150,17 +150,7 @@
   },
   "ARBANE": {
    "start": [
-    3,
-    2
-   ],
-   "dir": [
     0,
-    1
-   ]
-  },
-  "ROSE": {
-   "start": [
-    7,
     12
    ],
    "dir": [
@@ -168,14 +158,24 @@
     0
    ]
   },
-  "SODA": {
+  "ROSE": {
    "start": [
-    0,
-    0
+    2,
+    6
    ],
    "dir": [
     0,
     1
+   ]
+  },
+  "SODA": {
+   "start": [
+    9,
+    13
+   ],
+   "dir": [
+    1,
+    0
    ]
   }
  }
