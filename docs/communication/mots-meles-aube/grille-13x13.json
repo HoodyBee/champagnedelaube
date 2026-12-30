@@ -1,0 +1,191 @@
+{
+ "size": 13,
+ "seed": 1,
+ "grid": [
+  "TYCHARDONNAYY",
+  "BASANSALCOOLW",
+  "OLIPINOTBLANC",
+  "XZAHPINOTGRIS",
+  "BLANCDEBLANCS",
+  "SDKACCOTEAUXM",
+  "CUVEEDEMISECE",
+  "AASODAEUROSEU",
+  "RARBANENAMVGN",
+  "NRATAFIAOXAQI",
+  "PETITMESLIERE",
+  "HEXTRABRUTRYR",
+  "PINOTNOIROPSR"
+ ],
+ "solution": {
+  "BLANCDEBLANCS": {
+   "start": [
+    4,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "PETITMESLIER": {
+   "start": [
+    10,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "BLANCDENOIRS": {
+   "start": [
+    1,
+    0
+   ],
+   "dir": [
+    1,
+    1
+   ]
+  },
+  "CHARDONNAY": {
+   "start": [
+    0,
+    2
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "PINOTBLANC": {
+   "start": [
+    2,
+    3
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "SANSALCOOL": {
+   "start": [
+    1,
+    2
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "PINOTNOIR": {
+   "start": [
+    12,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "EXTRABRUT": {
+   "start": [
+    11,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "PINOTGRIS": {
+   "start": [
+    3,
+    4
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "MEUNIER": {
+   "start": [
+    5,
+    12
+   ],
+   "dir": [
+    1,
+    0
+   ]
+  },
+  "RATAFIA": {
+   "start": [
+    9,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "COTEAUX": {
+   "start": [
+    5,
+    5
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "DEMISEC": {
+   "start": [
+    6,
+    5
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ARBANE": {
+   "start": [
+    8,
+    1
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "CUVEE": {
+   "start": [
+    6,
+    0
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "ROSE": {
+   "start": [
+    7,
+    8
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  },
+  "SODA": {
+   "start": [
+    7,
+    2
+   ],
+   "dir": [
+    0,
+    1
+   ]
+  }
+ }
+}
